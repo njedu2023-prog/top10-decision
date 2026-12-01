@@ -3,7 +3,7 @@
   "trade_date": "20261201",
   "ts_code": "603090.SH",
   "frequency": "1MIN",
-  "rows": 130,
+  "rows": 182,
   "fields": [
     "ts_code",
     "time",
