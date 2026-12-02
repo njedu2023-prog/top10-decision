@@ -4,10 +4,10 @@
   "target_date": "20261202",
   "rows": 189,
   "sample_maturity": {
-    "PFILL_READY": 189
+    "FULLY_READY": 189
   },
   "label_ready_fill": 189,
-  "label_ready_ret": 0,
+  "label_ready_ret": 189,
   "y_fill_rate": 0.9417989417989417,
   "public_market_buyable_rate": 0.9417989417989417,
   "actual_order_fill_rate": null,
