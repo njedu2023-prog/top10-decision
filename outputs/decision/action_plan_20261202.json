@@ -15705,21 +15705,125 @@
     },
     "t": {
       "trade_date": "20261202",
-      "available": false,
-      "status": "DAILY_CLOSE_UNAVAILABLE",
+      "available": true,
+      "status": "FINAL_CLOSE",
       "scope": "all_a_share_daily_close",
-      "stock_count": 0,
-      "return_coverage": 0.0,
-      "up_count": 0,
-      "down_count": 0,
-      "flat_count": 0,
-      "limit_up_count": 0,
-      "classified_limit_up_count": 0,
-      "industry_top10": [],
-      "industry_counts": {},
-      "raw_close_available": false,
-      "coverage_against_d": 0.0,
-      "maturity_status": "WAITING_T_CLOSE"
+      "stock_count": 5575,
+      "return_coverage": 1.0,
+      "up_count": 3803,
+      "down_count": 1598,
+      "flat_count": 174,
+      "limit_up_count": 85,
+      "classified_limit_up_count": 85,
+      "industry_top10": [
+        {
+          "rank": 1,
+          "industry": "IT服务Ⅱ",
+          "limit_up_count": 13,
+          "share": 0.15294117647058825
+        },
+        {
+          "rank": 2,
+          "industry": "软件开发",
+          "limit_up_count": 6,
+          "share": 0.07058823529411765
+        },
+        {
+          "rank": 3,
+          "industry": "元件",
+          "limit_up_count": 4,
+          "share": 0.047058823529411764
+        },
+        {
+          "rank": 4,
+          "industry": "通信设备",
+          "limit_up_count": 4,
+          "share": 0.047058823529411764
+        },
+        {
+          "rank": 5,
+          "industry": "通用设备",
+          "limit_up_count": 4,
+          "share": 0.047058823529411764
+        },
+        {
+          "rank": 6,
+          "industry": "专用设备",
+          "limit_up_count": 3,
+          "share": 0.03529411764705882
+        },
+        {
+          "rank": 7,
+          "industry": "消费电子",
+          "limit_up_count": 3,
+          "share": 0.03529411764705882
+        },
+        {
+          "rank": 8,
+          "industry": "计算机设",
+          "limit_up_count": 3,
+          "share": 0.03529411764705882
+        },
+        {
+          "rank": 9,
+          "industry": "通信服务",
+          "limit_up_count": 3,
+          "share": 0.03529411764705882
+        },
+        {
+          "rank": 10,
+          "industry": "一般零售",
+          "limit_up_count": 2,
+          "share": 0.023529411764705882
+        }
+      ],
+      "industry_counts": {
+        "IT服务Ⅱ": 13,
+        "软件开发": 6,
+        "元件": 4,
+        "通信设备": 4,
+        "通用设备": 4,
+        "专用设备": 3,
+        "消费电子": 3,
+        "计算机设": 3,
+        "通信服务": 3,
+        "一般零售": 2,
+        "其他电子": 2,
+        "包装印刷": 2,
+        "服装家纺": 2,
+        "燃气Ⅱ": 2,
+        "物流": 2,
+        "电力": 2,
+        "电网设备": 2,
+        "自动化设": 2,
+        "休闲食品": 1,
+        "光学光电": 1,
+        "军工电子": 1,
+        "农产品加": 1,
+        "农化制品": 1,
+        "化学制品": 1,
+        "医疗器械": 1,
+        "半导体": 1,
+        "厨卫电器": 1,
+        "塑料": 1,
+        "家电零部": 1,
+        "房地产开发": 1,
+        "汽车零部件": 1,
+        "游戏Ⅱ": 1,
+        "照明设备": 1,
+        "特钢Ⅱ": 1,
+        "环境治理": 1,
+        "白酒Ⅱ": 1,
+        "贸易Ⅱ": 1,
+        "轨交设备": 1,
+        "酒店餐饮": 1,
+        "铁路公路": 1,
+        "饮料乳品": 1,
+        "黑色家电": 1
+      },
+      "raw_close_available": true,
+      "coverage_against_d": 1.0003588731383457,
+      "maturity_status": "FINAL_T_CLOSE"
     }
   },
   "observation_validation": {
