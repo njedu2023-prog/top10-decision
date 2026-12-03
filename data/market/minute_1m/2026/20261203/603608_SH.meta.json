@@ -1,9 +1,9 @@
 {
-  "source": "tushare:stk_mins",
+  "source": "tushare:rt_min_daily",
   "trade_date": "20261203",
   "ts_code": "603608.SH",
   "frequency": "1MIN",
-  "rows": 91,
+  "rows": 241,
   "fields": [
     "ts_code",
     "time",
