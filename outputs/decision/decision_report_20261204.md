@@ -3,7 +3,7 @@
 - signal_date: **20261203**
 - exec_date: **20261204**
 - exit_date: **20261207**
-- requested_trade_date: **20261203**
+- requested_trade_date: **auto**
 - regime: **CAUTION**
 - risk_budget: **0.7**
 - regime_reason: **tail_risk_mean=0.2538,volatility_mean=0.0511**
