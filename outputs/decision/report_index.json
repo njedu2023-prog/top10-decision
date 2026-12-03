@@ -1,6 +1,6 @@
 {
   "schema_version": "decision_report_index_v1",
-  "generated_at_utc": "2026-12-03T15:52:07+00:00",
+  "generated_at_utc": "2026-12-03T16:33:03+00:00",
   "latest_report_date": "20261204",
   "latest_report_file": "decision_report_20261204.md",
   "latest_action_url": "outputs/decision/action_plan_latest.json",
