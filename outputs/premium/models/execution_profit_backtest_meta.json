@@ -34,7 +34,7 @@
   "fill_auc": 0.7322577669119172,
   "fill_brier": 0.18121883342444436,
   "fill_baseline_brier": 0.22635071322849304,
-  "profit_rank_ic": 0.14019274376417237,
+  "profit_rank_ic": 0.14019274376417235,
   "positive_fold_rate": 0.0,
   "selected_fill_features": [
     "rank_pct",
