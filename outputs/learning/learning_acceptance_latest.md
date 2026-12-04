@@ -1,7 +1,7 @@
 # Learning Acceptance Latest
 
-- generated_at_utc: 2026-12-03T16:15:17+00:00
-- current_run_date: 20261203
+- generated_at_utc: 2026-12-04T12:07:01+00:00
+- current_run_date: 20261204
 - overall_pass: FAIL
 
 ## P_fill
