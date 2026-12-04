@@ -12,7 +12,7 @@
   "fill_auc": 0.7310891748003548,
   "fill_brier": 0.18214398207032867,
   "fill_baseline_brier": 0.22678362873154034,
-  "profit_rank_ic": 0.13460686600221486,
+  "profit_rank_ic": 0.1346068660022149,
   "top_quintile_mean_net_return": 0.0,
   "top_quintile_lift": -0.003933505294148233,
   "policy_days": 66,
