@@ -1,0 +1,45 @@
+{
+  "trade_date": "20261203",
+  "exec_date": "20261204",
+  "target_date": "20261207",
+  "rows": 74,
+  "eret_sample_eligible_rows": 63,
+  "sample_maturity": {
+    "FULLY_READY": 74
+  },
+  "label_ready_fill": 74,
+  "label_ready_ret": 74,
+  "quality_counts": {
+    "strong_tplus1_open_0930_fixed_open_0930": 63,
+    "not_filled_no_trade": 9,
+    "blocked_one_price_limit_down": 2
+  },
+  "ret_stats": {
+    "mean": -0.0696307798880696,
+    "median": -0.08384458077709589,
+    "min": -0.181081081081081,
+    "max": 0.19073569482288844,
+    "positive_rate": 0.12698412698412698
+  },
+  "target_column": "realized_ret_open_to_tplus1_open_0930",
+  "eret_truth_version": "eret_truth_v5_tplus1_open0930",
+  "return_holding_mode": "manual_buy_t_0925_auction_to_tplus1_open0930_exit",
+  "execution_contract": "D_signal_manual_T_0925_auction_guidance_Tplus1_open0930_exit",
+  "exit_policy": {
+    "version": "tplus1_open_0930_v1",
+    "latest_exit_time": "09:30",
+    "source_counts": {
+      "tplus1_open_0930": 63,
+      "": 9,
+      "daily_limit_truth": 2
+    }
+  },
+  "source": {
+    "pred_source": "/home/runner/work/top10-decision/top10-decision/data/pred/archive/pred_source_20261203.csv",
+    "fill_truth": "/home/runner/work/top10-decision/top10-decision/data/market/fill_truth_20261203.csv",
+    "target_daily": "/home/runner/work/top10-decision/top10-decision/data/market/raw/2026/20261207/daily.csv",
+    "target_auction": "/home/runner/work/top10-decision/top10-decision/data/market/raw/2026/20261207/stk_auction.csv",
+    "sample_maturity_csv": "/home/runner/work/top10-decision/top10-decision/data/market/sample_maturity_latest.csv"
+  },
+  "output": "/home/runner/work/top10-decision/top10-decision/data/market/eret_truth_20261203.csv"
+}
