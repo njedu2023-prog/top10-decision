@@ -13151,21 +13151,118 @@
     },
     "t": {
       "trade_date": "20261207",
-      "available": false,
-      "status": "DAILY_CLOSE_UNAVAILABLE",
+      "available": true,
+      "status": "FINAL_CLOSE",
       "scope": "all_a_share_daily_close",
-      "stock_count": 0,
-      "return_coverage": 0.0,
-      "up_count": 0,
-      "down_count": 0,
-      "flat_count": 0,
-      "limit_up_count": 0,
-      "classified_limit_up_count": 0,
-      "industry_top10": [],
-      "industry_counts": {},
-      "raw_close_available": false,
-      "coverage_against_d": 0.0,
-      "maturity_status": "WAITING_T_CLOSE"
+      "stock_count": 5578,
+      "return_coverage": 1.0,
+      "up_count": 1556,
+      "down_count": 3887,
+      "flat_count": 135,
+      "limit_up_count": 51,
+      "classified_limit_up_count": 51,
+      "industry_top10": [
+        {
+          "rank": 1,
+          "industry": "装修建材",
+          "limit_up_count": 4,
+          "share": 0.0784313725490196
+        },
+        {
+          "rank": 2,
+          "industry": "IT服务Ⅱ",
+          "limit_up_count": 3,
+          "share": 0.058823529411764705
+        },
+        {
+          "rank": 3,
+          "industry": "通用设备",
+          "limit_up_count": 3,
+          "share": 0.058823529411764705
+        },
+        {
+          "rank": 4,
+          "industry": "非白酒",
+          "limit_up_count": 3,
+          "share": 0.058823529411764705
+        },
+        {
+          "rank": 5,
+          "industry": "一般零售",
+          "limit_up_count": 2,
+          "share": 0.0392156862745098
+        },
+        {
+          "rank": 6,
+          "industry": "其他电子",
+          "limit_up_count": 2,
+          "share": 0.0392156862745098
+        },
+        {
+          "rank": 7,
+          "industry": "医疗服务",
+          "limit_up_count": 2,
+          "share": 0.0392156862745098
+        },
+        {
+          "rank": 8,
+          "industry": "家居用品",
+          "limit_up_count": 2,
+          "share": 0.0392156862745098
+        },
+        {
+          "rank": 9,
+          "industry": "白色家电",
+          "limit_up_count": 2,
+          "share": 0.0392156862745098
+        },
+        {
+          "rank": 10,
+          "industry": "计算机设",
+          "limit_up_count": 2,
+          "share": 0.0392156862745098
+        }
+      ],
+      "industry_counts": {
+        "装修建材": 4,
+        "IT服务Ⅱ": 3,
+        "通用设备": 3,
+        "非白酒": 3,
+        "一般零售": 2,
+        "其他电子": 2,
+        "医疗服务": 2,
+        "家居用品": 2,
+        "白色家电": 2,
+        "计算机设": 2,
+        "造纸": 2,
+        "互联网电": 1,
+        "光学光电": 1,
+        "动物保健": 1,
+        "化妆品": 1,
+        "化学制品": 1,
+        "化学制药": 1,
+        "塑料": 1,
+        "家电零部": 1,
+        "工业金属": 1,
+        "工程机械": 1,
+        "汽车零部件": 1,
+        "消费电子": 1,
+        "照明设备": 1,
+        "燃气Ⅱ": 1,
+        "环保设备": 1,
+        "环境治理": 1,
+        "电力": 1,
+        "白酒Ⅱ": 1,
+        "装修装饰": 1,
+        "软件开发": 1,
+        "通信服务": 1,
+        "通信设备": 1,
+        "酒店餐饮": 1,
+        "食品加工": 1
+      },
+      "raw_close_available": true,
+      "coverage_against_d": 1.0,
+      "maturity_status": "FINAL_T_CLOSE"
     }
   },
   "observation_validation": {
