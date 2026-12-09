@@ -10,7 +10,7 @@
   "limit_rows": 0,
   "feature_count": 18,
   "fill_auc": 0.7289677419354839,
-  "fill_brier": 0.18227906525315812,
+  "fill_brier": 0.18227906525315793,
   "fill_baseline_brier": 0.22598588224548644,
   "profit_rank_ic": 0.0652597402597403,
   "top_quintile_mean_net_return": -0.0008320742945879438,
