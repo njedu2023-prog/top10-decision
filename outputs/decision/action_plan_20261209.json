@@ -19476,21 +19476,120 @@
     },
     "t": {
       "trade_date": "20261209",
-      "available": false,
-      "status": "DAILY_CLOSE_UNAVAILABLE",
+      "available": true,
+      "status": "FINAL_CLOSE",
       "scope": "all_a_share_daily_close",
-      "stock_count": 0,
-      "return_coverage": 0.0,
-      "up_count": 0,
-      "down_count": 0,
-      "flat_count": 0,
-      "limit_up_count": 0,
-      "classified_limit_up_count": 0,
-      "industry_top10": [],
-      "industry_counts": {},
-      "raw_close_available": false,
-      "coverage_against_d": 0.0,
-      "maturity_status": "WAITING_T_CLOSE"
+      "stock_count": 5580,
+      "return_coverage": 1.0,
+      "up_count": 1024,
+      "down_count": 4463,
+      "flat_count": 93,
+      "limit_up_count": 53,
+      "classified_limit_up_count": 53,
+      "industry_top10": [
+        {
+          "rank": 1,
+          "industry": "汽车零部件",
+          "limit_up_count": 4,
+          "share": 0.07547169811320754
+        },
+        {
+          "rank": 2,
+          "industry": "IT服务Ⅱ",
+          "limit_up_count": 3,
+          "share": 0.05660377358490566
+        },
+        {
+          "rank": 3,
+          "industry": "自动化设",
+          "limit_up_count": 3,
+          "share": 0.05660377358490566
+        },
+        {
+          "rank": 4,
+          "industry": "计算机设",
+          "limit_up_count": 3,
+          "share": 0.05660377358490566
+        },
+        {
+          "rank": 5,
+          "industry": "旅游及景",
+          "limit_up_count": 2,
+          "share": 0.03773584905660377
+        },
+        {
+          "rank": 6,
+          "industry": "照明设备",
+          "limit_up_count": 2,
+          "share": 0.03773584905660377
+        },
+        {
+          "rank": 7,
+          "industry": "电机Ⅱ",
+          "limit_up_count": 2,
+          "share": 0.03773584905660377
+        },
+        {
+          "rank": 8,
+          "industry": "软件开发",
+          "limit_up_count": 2,
+          "share": 0.03773584905660377
+        },
+        {
+          "rank": 9,
+          "industry": "通信设备",
+          "limit_up_count": 2,
+          "share": 0.03773584905660377
+        },
+        {
+          "rank": 10,
+          "industry": "通用设备",
+          "limit_up_count": 2,
+          "share": 0.03773584905660377
+        }
+      ],
+      "industry_counts": {
+        "汽车零部件": 4,
+        "IT服务Ⅱ": 3,
+        "自动化设": 3,
+        "计算机设": 3,
+        "旅游及景": 2,
+        "照明设备": 2,
+        "电机Ⅱ": 2,
+        "软件开发": 2,
+        "通信设备": 2,
+        "通用设备": 2,
+        "酒店餐饮": 2,
+        "专业工程": 1,
+        "专业服务": 1,
+        "专用设备": 1,
+        "光学光电": 1,
+        "军工电子": 1,
+        "农化制品": 1,
+        "化学制品": 1,
+        "医疗服务": 1,
+        "半导体": 1,
+        "基础建设": 1,
+        "塑料": 1,
+        "多元金融": 1,
+        "家电零部": 1,
+        "工程咨询": 1,
+        "房地产开发": 1,
+        "摩托车及": 1,
+        "林业Ⅱ": 1,
+        "渔业": 1,
+        "物流": 1,
+        "电网设备": 1,
+        "白色家电": 1,
+        "航运港口": 1,
+        "装修建材": 1,
+        "通信服务": 1,
+        "金属新材": 1,
+        "非白酒": 1
+      },
+      "raw_close_available": true,
+      "coverage_against_d": 1.0001792435920416,
+      "maturity_status": "FINAL_T_CLOSE"
     }
   },
   "observation_validation": {
