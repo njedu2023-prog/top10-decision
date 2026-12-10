@@ -1,10 +1,17 @@
 {
   "schema_version": "decision_report_index_v1",
-  "generated_at_utc": "2026-12-10T05:59:44+00:00",
-  "latest_report_date": "20261210",
-  "latest_report_file": "decision_report_20261210.md",
+  "generated_at_utc": "2026-12-10T11:22:49+00:00",
+  "latest_report_date": "20261211",
+  "latest_report_file": "decision_report_20261211.md",
   "latest_action_url": "outputs/decision/action_plan_latest.json",
   "reports": [
+    {
+      "report_date": "20261211",
+      "report_file": "decision_report_20261211.md",
+      "report_url": "outputs/decision/decision_report_20261211.md",
+      "eval_url": "outputs/decision/eval_20261211.json",
+      "action_url": "outputs/decision/action_plan_20261211.json"
+    },
     {
       "report_date": "20261210",
       "report_file": "decision_report_20261210.md",
