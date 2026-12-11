@@ -15794,21 +15794,122 @@
     },
     "t": {
       "trade_date": "20261211",
-      "available": false,
-      "status": "DAILY_CLOSE_UNAVAILABLE",
+      "available": true,
+      "status": "FINAL_CLOSE",
       "scope": "all_a_share_daily_close",
-      "stock_count": 0,
-      "return_coverage": 0.0,
-      "up_count": 0,
-      "down_count": 0,
-      "flat_count": 0,
-      "limit_up_count": 0,
-      "classified_limit_up_count": 0,
-      "industry_top10": [],
-      "industry_counts": {},
-      "raw_close_available": false,
-      "coverage_against_d": 0.0,
-      "maturity_status": "WAITING_T_CLOSE"
+      "stock_count": 5579,
+      "return_coverage": 1.0,
+      "up_count": 2924,
+      "down_count": 2479,
+      "flat_count": 176,
+      "limit_up_count": 57,
+      "classified_limit_up_count": 57,
+      "industry_top10": [
+        {
+          "rank": 1,
+          "industry": "包装印刷",
+          "limit_up_count": 4,
+          "share": 0.07017543859649122
+        },
+        {
+          "rank": 2,
+          "industry": "电力",
+          "limit_up_count": 4,
+          "share": 0.07017543859649122
+        },
+        {
+          "rank": 3,
+          "industry": "IT服务Ⅱ",
+          "limit_up_count": 3,
+          "share": 0.05263157894736842
+        },
+        {
+          "rank": 4,
+          "industry": "一般零售",
+          "limit_up_count": 3,
+          "share": 0.05263157894736842
+        },
+        {
+          "rank": 5,
+          "industry": "旅游及景",
+          "limit_up_count": 3,
+          "share": 0.05263157894736842
+        },
+        {
+          "rank": 6,
+          "industry": "农产品加",
+          "limit_up_count": 2,
+          "share": 0.03508771929824561
+        },
+        {
+          "rank": 7,
+          "industry": "半导体",
+          "limit_up_count": 2,
+          "share": 0.03508771929824561
+        },
+        {
+          "rank": 8,
+          "industry": "家居用品",
+          "limit_up_count": 2,
+          "share": 0.03508771929824561
+        },
+        {
+          "rank": 9,
+          "industry": "汽车零部件",
+          "limit_up_count": 2,
+          "share": 0.03508771929824561
+        },
+        {
+          "rank": 10,
+          "industry": "环境治理",
+          "limit_up_count": 2,
+          "share": 0.03508771929824561
+        }
+      ],
+      "industry_counts": {
+        "包装印刷": 4,
+        "电力": 4,
+        "IT服务Ⅱ": 3,
+        "一般零售": 3,
+        "旅游及景": 3,
+        "农产品加": 2,
+        "半导体": 2,
+        "家居用品": 2,
+        "汽车零部件": 2,
+        "环境治理": 2,
+        "调味发酵": 2,
+        "休闲食品": 1,
+        "元件": 1,
+        "光伏设备": 1,
+        "养殖业": 1,
+        "农化制品": 1,
+        "化学制药": 1,
+        "化学原料": 1,
+        "医疗器械": 1,
+        "家电零部": 1,
+        "影视院线": 1,
+        "房地产开发": 1,
+        "教育": 1,
+        "文娱用品": 1,
+        "普钢": 1,
+        "消费电子": 1,
+        "渔业": 1,
+        "电机Ⅱ": 1,
+        "电池": 1,
+        "电网设备": 1,
+        "白色家电": 1,
+        "综合Ⅱ": 1,
+        "软件开发": 1,
+        "通信设备": 1,
+        "通用设备": 1,
+        "造纸": 1,
+        "酒店餐饮": 1,
+        "饮料乳品": 1,
+        "饲料": 1
+      },
+      "raw_close_available": true,
+      "coverage_against_d": 0.999820788530466,
+      "maturity_status": "FINAL_T_CLOSE"
     }
   },
   "observation_validation": {
