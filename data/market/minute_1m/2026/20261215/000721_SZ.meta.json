@@ -1,0 +1,18 @@
+{
+  "source": "tushare:stk_mins",
+  "trade_date": "20261215",
+  "ts_code": "000721.SZ",
+  "frequency": "1MIN",
+  "rows": 91,
+  "fields": [
+    "ts_code",
+    "time",
+    "open",
+    "close",
+    "high",
+    "low",
+    "vol",
+    "amount"
+  ],
+  "credential_persisted": false
+}
