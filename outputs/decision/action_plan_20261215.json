@@ -14968,21 +14968,106 @@
     },
     "t": {
       "trade_date": "20261215",
-      "available": false,
-      "status": "DAILY_CLOSE_UNAVAILABLE",
+      "available": true,
+      "status": "FINAL_CLOSE",
       "scope": "all_a_share_daily_close",
-      "stock_count": 0,
-      "return_coverage": 0.0,
-      "up_count": 0,
-      "down_count": 0,
-      "flat_count": 0,
-      "limit_up_count": 0,
-      "classified_limit_up_count": 0,
-      "industry_top10": [],
-      "industry_counts": {},
-      "raw_close_available": false,
-      "coverage_against_d": 0.0,
-      "maturity_status": "WAITING_T_CLOSE"
+      "stock_count": 5578,
+      "return_coverage": 1.0,
+      "up_count": 2146,
+      "down_count": 3261,
+      "flat_count": 171,
+      "limit_up_count": 41,
+      "classified_limit_up_count": 41,
+      "industry_top10": [
+        {
+          "rank": 1,
+          "industry": "半导体",
+          "limit_up_count": 5,
+          "share": 0.12195121951219512
+        },
+        {
+          "rank": 2,
+          "industry": "电机Ⅱ",
+          "limit_up_count": 4,
+          "share": 0.0975609756097561
+        },
+        {
+          "rank": 3,
+          "industry": "房地产开发",
+          "limit_up_count": 3,
+          "share": 0.07317073170731707
+        },
+        {
+          "rank": 4,
+          "industry": "汽车零部件",
+          "limit_up_count": 3,
+          "share": 0.07317073170731707
+        },
+        {
+          "rank": 5,
+          "industry": "专用设备",
+          "limit_up_count": 2,
+          "share": 0.04878048780487805
+        },
+        {
+          "rank": 6,
+          "industry": "乘用车",
+          "limit_up_count": 2,
+          "share": 0.04878048780487805
+        },
+        {
+          "rank": 7,
+          "industry": "小家电",
+          "limit_up_count": 2,
+          "share": 0.04878048780487805
+        },
+        {
+          "rank": 8,
+          "industry": "燃气Ⅱ",
+          "limit_up_count": 2,
+          "share": 0.04878048780487805
+        },
+        {
+          "rank": 9,
+          "industry": "电力",
+          "limit_up_count": 2,
+          "share": 0.04878048780487805
+        },
+        {
+          "rank": 10,
+          "industry": "电池",
+          "limit_up_count": 2,
+          "share": 0.04878048780487805
+        }
+      ],
+      "industry_counts": {
+        "半导体": 5,
+        "电机Ⅱ": 4,
+        "房地产开发": 3,
+        "汽车零部件": 3,
+        "专用设备": 2,
+        "乘用车": 2,
+        "小家电": 2,
+        "燃气Ⅱ": 2,
+        "电力": 2,
+        "电池": 2,
+        "自动化设": 2,
+        "一般零售": 1,
+        "专业工程": 1,
+        "其他电源": 1,
+        "商用车": 1,
+        "塑料": 1,
+        "煤炭开采": 1,
+        "环保设备": 1,
+        "环境治理": 1,
+        "白色家电": 1,
+        "纺织制造": 1,
+        "装修建材": 1,
+        "通用设备": 1
+      },
+      "raw_close_available": true,
+      "coverage_against_d": 1.0,
+      "maturity_status": "FINAL_T_CLOSE"
     }
   },
   "observation_validation": {
