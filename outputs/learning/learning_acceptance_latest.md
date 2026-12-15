@@ -1,6 +1,6 @@
 # Learning Acceptance Latest
 
-- generated_at_utc: 2026-12-14T12:18:24+00:00
+- generated_at_utc: 2026-12-15T11:38:25+00:00
 - current_run_date: 20261214
 - overall_pass: FAIL
 
