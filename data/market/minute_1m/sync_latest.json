@@ -1,18 +1,99 @@
 {
   "source": "tushare",
-  "trade_date": "20261215",
+  "trade_date": "20261216",
   "signal_date": "",
   "calendar_path": "data/market/trade_cal_sse.csv",
   "calendar_rows": 365,
-  "candidate_codes": 80,
+  "candidate_codes": 77,
   "request_timeout_seconds": 8,
   "workers": 6,
-  "minute_files_written": 80,
+  "minute_files_written": 0,
   "minute_sync_skipped_non_current_date": false,
   "auction_truth_source": "tushare:stk_auction_o",
-  "auction_truth_status": "written",
-  "auction_truth_rows": 80,
-  "auction_truth_path": "data/market/raw/2026/20261215/stk_auction_o.csv",
-  "failures": [],
+  "auction_truth_status": "source_pending_or_empty",
+  "auction_truth_rows": 0,
+  "auction_truth_path": "",
+  "failures": [
+    {
+      "ts_code": "603191.SH",
+      "reason": "empty"
+    },
+    {
+      "ts_code": "600126.SH",
+      "reason": "empty"
+    },
+    {
+      "ts_code": "001230.SZ",
+      "reason": "empty"
+    },
+    {
+      "ts_code": "600719.SH",
+      "reason": "empty"
+    },
+    {
+      "ts_code": "600797.SH",
+      "reason": "empty"
+    },
+    {
+      "ts_code": "000818.SZ",
+      "reason": "empty"
+    },
+    {
+      "ts_code": "002432.SZ",
+      "reason": "empty"
+    },
+    {
+      "ts_code": "000409.SZ",
+      "reason": "empty"
+    },
+    {
+      "ts_code": "003039.SZ",
+      "reason": "empty"
+    },
+    {
+      "ts_code": "605179.SH",
+      "reason": "empty"
+    },
+    {
+      "ts_code": "605011.SH",
+      "reason": "empty"
+    },
+    {
+      "ts_code": "600396.SH",
+      "reason": "empty"
+    },
+    {
+      "ts_code": "000721.SZ",
+      "reason": "empty"
+    },
+    {
+      "ts_code": "603370.SH",
+      "reason": "empty"
+    },
+    {
+      "ts_code": "001259.SZ",
+      "reason": "empty"
+    },
+    {
+      "ts_code": "605068.SH",
+      "reason": "empty"
+    },
+    {
+      "ts_code": "603307.SH",
+      "reason": "empty"
+    },
+    {
+      "ts_code": "600173.SH",
+      "reason": "empty"
+    },
+    {
+      "ts_code": "002364.SZ",
+      "reason": "empty"
+    },
+    {
+      "ts_code": "001212.SZ",
+      "reason": "empty"
+    }
+  ],
   "token_persisted": false
 }
