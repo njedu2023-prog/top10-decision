@@ -95,6 +95,7 @@
       gap: 18px;
       align-items: center;
     }
+    main:not(.has-report) > :not(#statusBand, footer) { display: none; }
     .status-band.good { border-left-color: var(--good); background: var(--good-soft); }
     .status-band.warn { border-left-color: var(--warn); background: var(--warn-soft); }
     .status-band.bad { border-left-color: var(--bad); background: var(--bad-soft); }
@@ -710,8 +711,8 @@
   <main>
     <section id="statusBand" class="status-band warn">
       <div>
-        <p class="status-kicker">执行结论</p>
-        <h2 id="statusTitle" class="status-title">正在加载</h2>
+        <p id="statusKicker" class="status-kicker">执行结论</p>
+        <h2 id="statusTitle" class="status-title" aria-live="polite">正在加载</h2>
       </div>
       <div class="date-contract">
         <div class="date-box"><span><b>D</b>信号日</span><strong id="signalDate">-</strong></div>
@@ -815,14 +816,14 @@
 
     const REPO = { owner: "njedu2023-prog", name: "top10-decision", branch: "main" };
     const RAW_BASE = `https://raw.githubusercontent.com/${REPO.owner}/${REPO.name}/${REPO.branch}/`;
-    const CACHE_KEY = "decision-dashboard-v11-open0930-cache";
+    const CACHE_KEY = "decision-dashboard-complete-v1";
     const els = Object.fromEntries([
-      "prevBtn", "refreshBtn", "nextBtn", "statusBand", "statusTitle", "brandDates",
+      "prevBtn", "refreshBtn", "nextBtn", "statusBand", "statusKicker", "statusTitle", "brandDates",
       "signalDate", "execDate", "exitDate", "top10BacktestCount", "top10BacktestContent", "top10BacktestNote", "metrics", "metricsCount", "sentimentState", "sentimentMetrics", "sentimentIndustries", "stageSignalDate", "stageGeneratedTime", "stageCount", "stageContent", "observationUpdate", "observationMetrics",
       "observationNote", "pathDiagnosticsCount", "pathDiagnosticsContent", "pathDiagnosticsNote", "candidateCount", "actionContent", "auditContent", "reportContent", "footer"
     ].map(id => [id, document.getElementById(id)]));
 
-    const state = { reports: [], index: 0, current: null };
+    const state = { reports: [], index: 0, busy: false, preferRaw: false };
 
     function escapeHtml(value) {
       return String(value == null ? "" : value)
@@ -838,15 +839,25 @@
       return new URL(path, location.href).href;
     }
 
-    async function fetchPath(path, kind = "json") {
-      const primary = localUrl(path);
-      const urls = primary === RAW_BASE + path ? [primary] : [primary, RAW_BASE + path];
+    async function readUrl(url, kind) {
+      const response = await fetch(`${url}?v=${Date.now()}`, {
+        cache: "no-store", signal: AbortSignal.timeout(12000)
+      });
+      if (!response.ok) throw new Error(`HTTP ${response.status}`);
+      return kind === "text" ? response.text() : response.json();
+    }
+
+    function sources(path) {
+      const urls = [...new Set([localUrl(path), RAW_BASE + path])];
+      return state.preferRaw ? urls.reverse() : urls;
+    }
+
+    async function fetchPath(path, kind = "json", accept = () => true) {
       let lastError = null;
-      for (const url of urls) {
+      for (const url of sources(path)) {
         try {
-          const response = await fetch(`${url}${url.includes("?") ? "&" : "?"}v=${Date.now()}`, { cache: "no-store" });
-          if (!response.ok) throw new Error(`HTTP ${response.status}`);
-          return kind === "text" ? await response.text() : await response.json();
+          const value = await readUrl(url, kind);
+          if (accept(value)) return value;
         } catch (error) {
           lastError = error;
         }
@@ -1012,6 +1023,7 @@
     }
 
     function renderStatus(plan) {
+      els.statusKicker.textContent = "执行结论";
       const status = String(plan?.status_code || "PENDING_AUCTION_MODEL");
       const tone = status === "ACTIONABLE_BUY" ? "good" : status.startsWith("NO_TRADE") ? "bad" : "warn";
       els.statusBand.className = `status-band ${tone}`;
@@ -1256,7 +1268,12 @@
       </details>`;
     }
 
-    function renderStageWatchlist(plan) {
+    function promotionProbability(row) {
+      return Number(row.promotion_probability_quality_ready) === 1
+        ? row.predicted_promotion_probability : row.predicted_continuation_limit_up_probability;
+    }
+
+    function renderStageWatchlist(plan, reviewOnly) {
       const rows = Array.isArray(plan?.stage_watchlist) ? plan.stage_watchlist : [];
       const displayRows = [...rows].sort((left, right) => {
         const leftPromotionRank = finiteNumber(left?.promotion_rank);
@@ -1304,9 +1321,9 @@
         <td class="${finiteNumber(row.continuation_limit_up_hit) === 1 ? "positive" : ""}">${escapeHtml(continuationLabel(row.continuation_limit_up_hit))}</td>
         <td><span class="truth-badge ${truthClass(row.validation_status)}">${escapeHtml(row.validation_status_label || "待验证")}</span></td>
         <td class="${valueTone(row.actual_net_return)}">${signedPct(row.actual_net_return)}</td>
-        <td title="${Number(row.promotion_probability_quality_ready) === 1 ? "独立晋级概率已通过样本外校准门" : "独立晋级排序可用；精确概率未通过校准门，显示原模型概率"}">${pct(Number(row.promotion_probability_quality_ready) === 1 ? row.predicted_promotion_probability : row.predicted_continuation_limit_up_probability)}</td>
+        <td title="${Number(row.promotion_probability_quality_ready) === 1 ? "独立晋级概率已通过样本外校准门" : "独立晋级排序可用；精确概率未通过校准门，显示原模型概率"}">${pct(promotionProbability(row))}</td>
         <td>${pct(row.predicted_big_loss_probability)}</td>
-        <td class="reason">${row.action === "BUY" ? "允许买入" : "禁止买入"}</td>
+        <td class="reason">${reviewOnly ? "仅供复盘" : row.action === "BUY" ? "允许买入" : "禁止买入"}</td>
       </tr>`).join("");
       els.stageContent.innerHTML = `<div class="table-wrap"><table class="stage-table"><thead><tr>${headers.map((h, i) => `<th class="${[3,5,6,7,9,21].includes(i) ? "left" : ""}">${escapeHtml(h)}</th>`).join("")}</tr></thead><tbody>${body}</tbody></table></div>`;
     }
@@ -1402,7 +1419,12 @@
       els.pathDiagnosticsNote.textContent = `路径结果是诊断分组，不是独立交易策略。任一路径少于 ${minimumSamples} 笔时，收益与胜率仅展示原始事实，不着色、不参与交易结论；达到门槛也只代表可以开始观察，不能替代严格样本外检验。`;
     }
 
-    function renderActions(plan) {
+    function renderActions(plan, reviewOnly) {
+      if (reviewOnly) {
+        els.candidateCount.textContent = "历史报告";
+        els.actionContent.innerHTML = '<div class="empty">最新名单未确认，暂不提供操作参考。</div>';
+        return;
+      }
       const rows = Array.isArray(plan?.candidates) ? plan.candidates : [];
       els.candidateCount.textContent = `${rows.length} 条`;
       if (!rows.length) {
@@ -1432,7 +1454,7 @@
           <td>${escapeHtml(row.latest_exit_time || "09:30")}</td>
           <td>${pct(row.predicted_fill_probability)}</td>
           <td>${pct(row.predicted_exit_probability)}</td>
-          <td title="${Number(row.promotion_probability_quality_ready) === 1 ? "独立晋级概率已通过样本外校准门" : "精确概率未通过校准门，显示原模型概率"}">${pct(Number(row.promotion_probability_quality_ready) === 1 ? row.predicted_promotion_probability : row.predicted_continuation_limit_up_probability)}</td>
+          <td title="${Number(row.promotion_probability_quality_ready) === 1 ? "独立晋级概率已通过样本外校准门" : "精确概率未通过校准门，显示原模型概率"}">${pct(promotionProbability(row))}</td>
           <td>${pct(row.predicted_profit_probability)}</td>
           <td class="${valueTone(row.predicted_net_return)}">${pct(row.predicted_net_return)}</td>
           <td class="${valueTone(row.predicted_return_lcb)}">${pct(row.predicted_return_lcb)}</td>
@@ -1635,99 +1657,173 @@
     }
 
     function setNavigation() {
-      els.prevBtn.disabled = state.index >= state.reports.length - 1;
-      els.nextBtn.disabled = state.index <= 0;
+      els.refreshBtn.disabled = state.busy;
+      els.prevBtn.disabled = state.busy || state.index >= state.reports.length - 1;
+      els.nextBtn.disabled = state.busy || state.index <= 0;
     }
 
-    function cacheCurrent(info, plan, md) {
-      try { localStorage.setItem(CACHE_KEY, JSON.stringify({ info, plan, md, savedAt: Date.now() })); } catch (_) {}
+    function matchesDates(info, plan) {
+      const date = info?.report_date;
+      return /^20\d{6}$/.test(date) && plan?.report_date === date && plan.exec_date === date &&
+        plan.report_file === info.report_file && /^20\d{6}$/.test(plan.signal_date) &&
+        /^20\d{6}$/.test(plan.exit_date) && plan.signal_date < date && date < plan.exit_date;
     }
 
-    function loadCache() {
-      try { return JSON.parse(localStorage.getItem(CACHE_KEY) || "null"); } catch (_) { return null; }
+    // A successful HTTP response can still contain the daily job's temporary picks.
+    // Require model outputs, not future T/T+1 outcomes or formal buy authorization.
+    function isComplete(info, plan, strict = true) {
+      const model = plan?.model;
+      if (!matchesDates(info, plan) || plan.status_code === "NO_TRADE_GUARDRAIL" ||
+          !/^(NO_TRADE_MODEL_NOT_PROMOTED|NO_TRADE_NO_POSITIVE_EDGE|ACTIONABLE_BUY)$/.test(plan.status_code) ||
+          model?.prediction_matches_report !== true) return false;
+      // Earlier archives predate promotion and trade ranks.
+      if (!strict && /^auction_v(?:[1-9]|1[0-2])_/.test(model.version)) return true;
+      if (model.ready !== true || model.artifact_versions_match !== true ||
+          model.artifact_fingerprints_match !== true || model.trade_selector_artifacts_match !== true ||
+          !Array.isArray(plan.candidates) ||
+          (plan.market_sentiment?.signal_date && plan.market_sentiment.signal_date !== plan.signal_date) ||
+          (plan.observation_validation?.exec_date && plan.observation_validation.exec_date !== plan.exec_date)) return false;
+      const rows = plan.stage_watchlist;
+      const total = plan.stage_watch_eligible_count;
+      if (!Array.isArray(rows) || !Number.isInteger(total) || total < 0 ||
+          rows.length !== plan.stage_watch_count || rows.length !== Math.min(total, 10) ||
+          new Set(rows.map(row => row?.ts_code)).size !== rows.length) return false;
+      const probability = value => Number.isFinite(value) && value >= 0 && value <= 1;
+      return rows.every(row => row?.ts_code && row.promotion_rank > 0 && row.trade_rank > 0 &&
+        row.observation_max_price > 0 && probability(promotionProbability(row)) &&
+        probability(row.predicted_big_loss_probability));
     }
 
-    async function loadReport(index) {
-      state.index = Math.max(0, Math.min(index, state.reports.length - 1));
-      setNavigation();
-      const info = state.reports[state.index];
-      if (!info) throw new Error("报告索引为空");
-      const actionPath = info.action_url || `outputs/decision/action_plan_${info.report_date}.json`;
-      const [planResult, reportResult] = await Promise.allSettled([
-        fetchPath(actionPath),
-        fetchPath(info.report_url || `outputs/decision/${info.report_file}`, "text")
-      ]);
-      let plan = planResult.status === "fulfilled" ? planResult.value : null;
-      if (!plan && state.index === 0) {
-        try { plan = await fetchPath("outputs/decision/action_plan_latest.json"); } catch (_) {}
+    function cachedReport() {
+      try {
+        const data = JSON.parse(localStorage.getItem(CACHE_KEY));
+        if (data && isComplete(data.info, data.plan)) return data;
+      } catch (_) {}
+      return null;
+    }
+
+    async function readIndex() {
+      // Pages and main can be on different deployments even when both return 200.
+      state.preferRaw = false;
+      const results = await Promise.allSettled(sources("outputs/decision/report_index.json")
+        .map(url => readUrl(url, "json")));
+      const updated = result => Date.parse(result?.value?.generated_at_utc) || 0;
+      state.preferRaw = updated(results[1]) > updated(results[0]);
+      const reports = new Map();
+      for (const { value } of results) {
+        if (!Array.isArray(value?.reports)) continue;
+        for (const info of value.reports) {
+          const date = info?.report_date;
+          if (/^20\d{6}$/.test(date) && info.report_file === `decision_report_${date}.md`) {
+            reports.set(date, info);
+          }
+        }
       }
-      const md = reportResult.status === "fulfilled" ? reportResult.value : "";
-      if (!plan) {
-        plan = {
-          report_date: info.report_date,
-          status_code: "PENDING_AUCTION_MODEL",
-          status_label: "行动计划尚未生成",
-          model: { promoted: false, prediction_matches_report: false, promotion_failures: [] },
-          candidates: []
-        };
+      return [...reports.values()].sort((a, b) => b.report_date.localeCompare(a.report_date));
+    }
+
+    async function readReport(info, latest, strict) {
+      const accept = plan => isComplete(info, plan, strict) ||
+        (matchesDates(info, plan) && plan.status_code === "NO_TRADE_GUARDRAIL");
+      let plan = await fetchPath(`outputs/decision/action_plan_${info.report_date}.json`, "json", accept)
+        .catch(() => null);
+      if (!plan && latest) {
+        plan = await fetchPath("outputs/decision/action_plan_latest.json", "json", accept).catch(() => null);
       }
-      state.current = { info, plan, md };
+      if (!plan) return null;
+      if (plan.status_code === "NO_TRADE_GUARDRAIL") return { info, plan };
+      const md = await fetchPath(`outputs/decision/${info.report_file}`, "text", text =>
+        ["signal_date", "exec_date", "exit_date"].every(key => extractField(text, key) === plan[key])
+      ).catch(() => "");
+      return { info, plan, md };
+    }
+
+    function displayReport({ info, plan, md }, warning = "") {
       renderStatus(plan);
+      if (warning) {
+        els.statusBand.className = "status-band warn";
+        els.statusKicker.textContent = warning;
+        els.statusTitle.textContent = `历史报告 D：${dateText(plan.signal_date)} · 仅供复盘`;
+      }
       renderTop10Backtest(plan);
       renderMetrics(plan);
       renderSentiment(plan);
-      renderStageWatchlist(plan);
+      renderStageWatchlist(plan, Boolean(warning));
       renderObservationStatistics(plan);
       renderPathDiagnostics(plan);
-      renderActions(plan);
+      renderActions(plan, Boolean(warning));
       renderAudit(plan);
       renderReport(md, info.report_file);
-      cacheCurrent(info, plan, md);
       els.footer.textContent = `Decision · ${info.report_file} · 本页面不自动刷新 · 本次读取 ${new Date().toLocaleString("zh-CN")}`;
+      document.querySelector("main").classList.add("has-report");
     }
 
-    async function initialize(force = false) {
-      els.refreshBtn.disabled = true;
+    function unavailable(message, stopPlan = null) {
+      document.querySelector("main").classList.remove("has-report");
+      els.footer.textContent = "Decision · 本页面不自动刷新";
+      if (stopPlan) {
+        renderStatus(stopPlan);
+        els.statusTitle.textContent = "停手：风控阻止交易";
+        return;
+      }
+      els.statusBand.className = "status-band warn";
+      els.statusKicker.textContent = "暂无完整名单";
+      els.statusTitle.textContent = message;
+      els.brandDates.textContent = "";
+      els.signalDate.textContent = els.execDate.textContent = els.exitDate.textContent = "-";
+    }
+
+    async function loadReport(index = 0) {
+      if (state.busy) return;
+      state.busy = true;
+      setNavigation();
       try {
-        if (force) state.reports = [];
-        const index = await fetchPath("outputs/decision/report_index.json");
-        const reports = Array.isArray(index?.reports) ? index.reports : [];
-        state.reports = reports.filter(item => /^decision_report_20\d{6}\.md$/.test(item.report_file || ""));
-        if (!state.reports.length) throw new Error("report_index 没有报告记录");
-        state.index = 0;
-        await loadReport(0);
+        const cached = cachedReport();
+        if (index === 0) {
+          state.reports = await readIndex();
+          if (!state.reports.length || cached?.info.report_date > state.reports[0].report_date) {
+            state.index = 0;
+            if (!cached) return unavailable("报告索引暂不可用");
+            state.reports = [cached.info];
+            return displayReport(cached, "最新数据未确认 · 本地缓存");
+          }
+        }
+        state.index = index;
+        const target = state.reports[index];
+        if (!target) return unavailable("没有对应报告");
+        // Automatic fallback is bounded and follows the exchange report index, never calendar arithmetic.
+        const end = index === 0 ? Math.min(4, state.reports.length) : index + 1;
+        for (let i = index; i < end; i++) {
+          const info = state.reports[i];
+          const result = await readReport(info, i === 0, index === 0);
+          if (result) {
+            state.index = i;
+            if (result.plan.status_code === "NO_TRADE_GUARDRAIL") return unavailable("", result.plan);
+            const warning = i !== index ? `T：${dateText(target.report_date)} 完整名单尚未就绪` : "";
+            displayReport(result, warning);
+            if (i === 0) {
+              try { localStorage.setItem(CACHE_KEY, JSON.stringify(result)); } catch (_) {}
+            }
+            return;
+          }
+          if (index === 0 && cached?.info.report_date === info.report_date) {
+            state.index = i;
+            return displayReport(cached, `T：${dateText(target.report_date)} 最新数据未确认 · 本地缓存`);
+          }
+        }
+        unavailable(`T：${dateText(target.report_date)} 完整名单暂不可用`);
       } catch (error) {
-        const cached = loadCache();
-        if (!cached?.plan) throw error;
-        state.reports = [cached.info || { report_file: "cached_report", report_date: cached.plan.report_date || "" }];
-        state.index = 0;
-        renderStatus(cached.plan);
-        renderTop10Backtest(cached.plan);
-        renderMetrics(cached.plan);
-        renderSentiment(cached.plan);
-        renderStageWatchlist(cached.plan);
-        renderObservationStatistics(cached.plan);
-        renderPathDiagnostics(cached.plan);
-        renderActions(cached.plan);
-        renderAudit(cached.plan);
-        renderReport(cached.md || "", cached.info?.report_file || "cached_report");
-        setNavigation();
+        unavailable(`读取失败：${error.message}`);
       } finally {
-        els.refreshBtn.disabled = false;
+        state.busy = false;
+        setNavigation();
       }
     }
 
-    els.refreshBtn.addEventListener("click", () => initialize(true));
-    els.prevBtn.addEventListener("click", () => loadReport(state.index + 1).catch(showError));
-    els.nextBtn.addEventListener("click", () => loadReport(state.index - 1).catch(showError));
-
-    function showError(error) {
-      els.statusBand.className = "status-band bad";
-      els.statusTitle.textContent = `读取失败：${String(error?.message || error || "未知错误")}`;
-    }
-
-    window.addEventListener("error", event => showError(event.error || event.message));
-    initialize(false).catch(showError);
+    els.refreshBtn.addEventListener("click", () => loadReport());
+    els.prevBtn.addEventListener("click", () => loadReport(state.index + 1));
+    els.nextBtn.addEventListener("click", () => loadReport(state.index - 1));
+    loadReport();
   </script>
 </body>
 </html>
