@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-15T11:51:58",
+  "generated_at": "2026-12-16T07:21:18",
   "source": "docs/weights/weights_YYYYMMDD.csv::target_rank_then_backup_rank",
-  "raw_samples": 1970,
+  "raw_samples": 1980,
   "verified_samples": 1946,
-  "unverified_samples": 24,
+  "unverified_samples": 34,
   "up_count": 1120,
   "up_rate": 57.554,
   "limit_up_count": 485,
