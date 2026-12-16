@@ -31,9 +31,9 @@
   "post_release_mean_net_return": -0.000796413967677032,
   "post_release_net_return_lcb": -0.0015928279353540635,
   "release_d_date": "20260807",
-  "fill_auc": 0.7238583013230901,
-  "fill_brier": 0.18612818420428656,
-  "fill_baseline_brier": 0.22611953054730324,
+  "fill_auc": 0.721112641567187,
+  "fill_brier": 0.18752691918538955,
+  "fill_baseline_brier": 0.2267810810965016,
   "profit_rank_ic": 0.1252910052910053,
   "positive_fold_rate": 0.0,
   "selected_fill_features": [
@@ -62,7 +62,7 @@
     "t_intraday_ret_pred",
     "t_touch_limitup_prob_model"
   ],
-  "data_fingerprint": "b962e7413b100dde2af1169a12837d69ed6e35421419ff026c39914ac9686bd2",
+  "data_fingerprint": "fdeca6767cdf75f343a78077957312ec06af4e1257c26a6a528e5492d3925c61",
   "feature_fingerprint": "8c5c3584063629abccceac1dad3280d071af68d22bce4de7ef7d43eb332a7b5d",
   "validation_mode": "purged_expanding_walk_forward_2d_embargo",
   "truth_source": "premium_execution_truth_ledger.csv",
