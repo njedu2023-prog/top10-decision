@@ -9561,7 +9561,7 @@
       "actual_net_return": null,
       "exit_reason": null,
       "truth_source": "pending",
-      "truth_generated_at_utc": "2026-12-17T11:57:50+00:00",
+      "truth_generated_at_utc": "2026-12-17T15:07:12+00:00",
       "validation_status_label": "等待T日收盘",
       "prediction_timing_label": "9:25前冻结"
     },
@@ -9685,7 +9685,7 @@
       "actual_net_return": null,
       "exit_reason": null,
       "truth_source": "pending",
-      "truth_generated_at_utc": "2026-12-17T11:57:50+00:00",
+      "truth_generated_at_utc": "2026-12-17T15:07:12+00:00",
       "validation_status_label": "等待T日收盘",
       "prediction_timing_label": "9:25前冻结"
     },
@@ -9809,7 +9809,7 @@
       "actual_net_return": null,
       "exit_reason": null,
       "truth_source": "pending",
-      "truth_generated_at_utc": "2026-12-17T11:57:50+00:00",
+      "truth_generated_at_utc": "2026-12-17T15:07:12+00:00",
       "validation_status_label": "等待T日收盘",
       "prediction_timing_label": "9:25前冻结"
     },
@@ -9933,7 +9933,7 @@
       "actual_net_return": null,
       "exit_reason": null,
       "truth_source": "pending",
-      "truth_generated_at_utc": "2026-12-17T11:57:50+00:00",
+      "truth_generated_at_utc": "2026-12-17T15:07:12+00:00",
       "validation_status_label": "等待T日收盘",
       "prediction_timing_label": "9:25前冻结"
     },
@@ -10057,7 +10057,7 @@
       "actual_net_return": null,
       "exit_reason": null,
       "truth_source": "pending",
-      "truth_generated_at_utc": "2026-12-17T11:57:50+00:00",
+      "truth_generated_at_utc": "2026-12-17T15:07:12+00:00",
       "validation_status_label": "等待T日收盘",
       "prediction_timing_label": "9:25前冻结"
     },
@@ -10181,7 +10181,7 @@
       "actual_net_return": null,
       "exit_reason": null,
       "truth_source": "pending",
-      "truth_generated_at_utc": "2026-12-17T11:57:50+00:00",
+      "truth_generated_at_utc": "2026-12-17T15:07:12+00:00",
       "validation_status_label": "等待T日收盘",
       "prediction_timing_label": "9:25前冻结"
     }
@@ -14159,96 +14159,111 @@
       "up_count": 2726,
       "down_count": 2615,
       "flat_count": 236,
-      "limit_up_count": 48,
-      "classified_limit_up_count": 48,
+      "limit_up_count": 83,
+      "classified_limit_up_count": 83,
       "industry_top10": [
         {
           "rank": 1,
           "industry": "汽车零部件",
-          "limit_up_count": 5,
-          "share": 0.10416666666666667
+          "limit_up_count": 9,
+          "share": 0.10843373493975904
         },
         {
           "rank": 2,
-          "industry": "通信设备",
-          "limit_up_count": 5,
-          "share": 0.10416666666666667
+          "industry": "消费电子",
+          "limit_up_count": 9,
+          "share": 0.10843373493975904
         },
         {
           "rank": 3,
-          "industry": "消费电子",
-          "limit_up_count": 4,
-          "share": 0.08333333333333333
+          "industry": "IT服务Ⅱ",
+          "limit_up_count": 5,
+          "share": 0.060240963855421686
         },
         {
           "rank": 4,
-          "industry": "IT服务Ⅱ",
-          "limit_up_count": 3,
-          "share": 0.0625
+          "industry": "通信设备",
+          "limit_up_count": 5,
+          "share": 0.060240963855421686
         },
         {
           "rank": 5,
-          "industry": "电网设备",
-          "limit_up_count": 3,
-          "share": 0.0625
+          "industry": "房地产开发",
+          "limit_up_count": 4,
+          "share": 0.04819277108433735
         },
         {
           "rank": 6,
-          "industry": "专用设备",
-          "limit_up_count": 2,
-          "share": 0.041666666666666664
+          "industry": "软件开发",
+          "limit_up_count": 4,
+          "share": 0.04819277108433735
         },
         {
           "rank": 7,
-          "industry": "化学制品",
-          "limit_up_count": 2,
-          "share": 0.041666666666666664
+          "industry": "电网设备",
+          "limit_up_count": 3,
+          "share": 0.03614457831325301
         },
         {
           "rank": 8,
-          "industry": "房地产开发",
-          "limit_up_count": 2,
-          "share": 0.041666666666666664
+          "industry": "计算机设",
+          "limit_up_count": 3,
+          "share": 0.03614457831325301
         },
         {
           "rank": 9,
-          "industry": "计算机设",
+          "industry": "专业服务",
           "limit_up_count": 2,
-          "share": 0.041666666666666664
+          "share": 0.024096385542168676
         },
         {
           "rank": 10,
-          "industry": "一般零售",
-          "limit_up_count": 1,
-          "share": 0.020833333333333332
+          "industry": "专用设备",
+          "limit_up_count": 2,
+          "share": 0.024096385542168676
         }
       ],
       "industry_counts": {
-        "汽车零部件": 5,
+        "汽车零部件": 9,
+        "消费电子": 9,
+        "IT服务Ⅱ": 5,
         "通信设备": 5,
-        "消费电子": 4,
-        "IT服务Ⅱ": 3,
+        "房地产开发": 4,
+        "软件开发": 4,
         "电网设备": 3,
+        "计算机设": 3,
+        "专业服务": 2,
         "专用设备": 2,
         "化学制品": 2,
-        "房地产开发": 2,
-        "计算机设": 2,
+        "医疗器械": 2,
+        "半导体": 2,
         "一般零售": 1,
-        "专业服务": 1,
         "乘用车": 1,
+        "元件": 1,
+        "光伏设备": 1,
+        "养殖业": 1,
         "军工电子": 1,
         "农产品加": 1,
         "动物保健": 1,
         "包装印刷": 1,
-        "医疗器械": 1,
-        "半导体": 1,
+        "化学原料": 1,
+        "医疗服务": 1,
         "家电零部": 1,
+        "工业金属": 1,
+        "工程机械": 1,
+        "影视院线": 1,
         "房地产服务": 1,
+        "旅游及景": 1,
+        "汽车服务": 1,
         "照明设备": 1,
+        "燃气Ⅱ": 1,
         "物流": 1,
+        "环保设备": 1,
+        "环境治理": 1,
         "电机Ⅱ": 1,
         "电池": 1,
-        "软件开发": 1,
+        "自动化设": 1,
+        "装修建材": 1,
         "通信服务": 1,
         "通用设备": 1,
         "造纸": 1,
@@ -14284,7 +14299,7 @@
     "premarket_valid_rows": 6,
     "retrospective_rows": 0,
     "pending_rows": 6,
-    "generated_at_utc": "2026-12-17T11:57:50+00:00",
+    "generated_at_utc": "2026-12-17T15:07:12+00:00",
     "public_market_proxy": true,
     "execution_mode": "market_at_open_proxy",
     "market_open_fill_assumption": true,
@@ -14294,7 +14309,7 @@
   "observation_statistics": {
     "schema_version": "decision_observation_validation_v4_auction_truth",
     "status": "ok",
-    "generated_at_utc": "2026-12-17T11:57:51+00:00",
+    "generated_at_utc": "2026-12-17T15:07:13+00:00",
     "validation_start_exec_date": "20260721",
     "validation_mode": "market_at_open_proxy",
     "market_open_fill_assumption": true,
