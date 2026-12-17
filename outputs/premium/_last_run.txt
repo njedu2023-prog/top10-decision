@@ -1,8 +1,8 @@
 trade_date: 20261217
-run_id: gh_50126115038
-commit_sha: 6e593edb064b
+run_id: gh_50131589864
+commit_sha: 6eaa440e124e
 model_version: premium_v4_a_share_d_t_t1
-created_at_utc: 2026-12-17T18:56:21Z
+created_at_utc: 2026-12-17T19:01:01Z
 ok: True
 buy_date: 20261218
 target_date: 20261221
