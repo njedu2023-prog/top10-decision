@@ -7,93 +7,12 @@
   "candidate_codes": 62,
   "request_timeout_seconds": 8,
   "workers": 6,
-  "minute_files_written": 0,
+  "minute_files_written": 62,
   "minute_sync_skipped_non_current_date": false,
   "auction_truth_source": "tushare:stk_auction_o",
   "auction_truth_status": "source_pending_or_empty",
   "auction_truth_rows": 0,
   "auction_truth_path": "",
-  "failures": [
-    {
-      "ts_code": "000572.SZ",
-      "reason": "empty"
-    },
-    {
-      "ts_code": "600376.SH",
-      "reason": "empty"
-    },
-    {
-      "ts_code": "600719.SH",
-      "reason": "empty"
-    },
-    {
-      "ts_code": "001212.SZ",
-      "reason": "empty"
-    },
-    {
-      "ts_code": "001259.SZ",
-      "reason": "empty"
-    },
-    {
-      "ts_code": "603119.SH",
-      "reason": "empty"
-    },
-    {
-      "ts_code": "000890.SZ",
-      "reason": "empty"
-    },
-    {
-      "ts_code": "603370.SH",
-      "reason": "empty"
-    },
-    {
-      "ts_code": "002364.SZ",
-      "reason": "empty"
-    },
-    {
-      "ts_code": "002133.SZ",
-      "reason": "empty"
-    },
-    {
-      "ts_code": "603316.SH",
-      "reason": "empty"
-    },
-    {
-      "ts_code": "600712.SH",
-      "reason": "empty"
-    },
-    {
-      "ts_code": "002576.SZ",
-      "reason": "empty"
-    },
-    {
-      "ts_code": "002058.SZ",
-      "reason": "empty"
-    },
-    {
-      "ts_code": "603637.SH",
-      "reason": "empty"
-    },
-    {
-      "ts_code": "600658.SH",
-      "reason": "empty"
-    },
-    {
-      "ts_code": "605555.SH",
-      "reason": "empty"
-    },
-    {
-      "ts_code": "600854.SH",
-      "reason": "empty"
-    },
-    {
-      "ts_code": "002480.SZ",
-      "reason": "empty"
-    },
-    {
-      "ts_code": "603926.SH",
-      "reason": "empty"
-    }
-  ],
+  "failures": [],
   "token_persisted": false
 }
