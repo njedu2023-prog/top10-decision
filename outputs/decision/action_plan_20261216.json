@@ -9456,7 +9456,7 @@
       "actual_net_return": 0.0530368521160246,
       "exit_reason": "fixed_open_0930",
       "truth_source": "tushare_stk_auction_o",
-      "truth_generated_at_utc": "2026-12-17T20:01:01+00:00",
+      "truth_generated_at_utc": "2026-12-18T05:20:06+00:00",
       "validation_status_label": "T+1最终完成",
       "prediction_timing_label": "9:25前冻结"
     },
@@ -9580,7 +9580,7 @@
       "actual_net_return": 0.0193095238095241,
       "exit_reason": "fixed_open_0930",
       "truth_source": "tushare_stk_auction_o",
-      "truth_generated_at_utc": "2026-12-17T20:01:01+00:00",
+      "truth_generated_at_utc": "2026-12-18T05:20:06+00:00",
       "validation_status_label": "T+1最终完成",
       "prediction_timing_label": "9:25前冻结"
     },
@@ -9704,7 +9704,7 @@
       "actual_net_return": -0.0258414634146341,
       "exit_reason": "fixed_open_0930",
       "truth_source": "tushare_stk_auction_o",
-      "truth_generated_at_utc": "2026-12-17T20:01:01+00:00",
+      "truth_generated_at_utc": "2026-12-18T05:20:06+00:00",
       "validation_status_label": "T+1最终完成",
       "prediction_timing_label": "9:25前冻结"
     },
@@ -9828,7 +9828,7 @@
       "actual_net_return": 0.0688590733590734,
       "exit_reason": "fixed_open_0930",
       "truth_source": "tushare_stk_auction_o",
-      "truth_generated_at_utc": "2026-12-17T20:01:01+00:00",
+      "truth_generated_at_utc": "2026-12-18T05:20:06+00:00",
       "validation_status_label": "T+1最终完成",
       "prediction_timing_label": "9:25前冻结"
     },
@@ -9952,7 +9952,7 @@
       "actual_net_return": -0.129910220346929,
       "exit_reason": "fixed_open_0930",
       "truth_source": "tushare_stk_auction_o",
-      "truth_generated_at_utc": "2026-12-17T20:01:01+00:00",
+      "truth_generated_at_utc": "2026-12-18T05:20:06+00:00",
       "validation_status_label": "T+1最终完成",
       "prediction_timing_label": "9:25前冻结"
     },
@@ -10076,7 +10076,7 @@
       "actual_net_return": -0.1440061728395061,
       "exit_reason": "fixed_open_0930",
       "truth_source": "tushare_stk_auction_o",
-      "truth_generated_at_utc": "2026-12-17T20:01:01+00:00",
+      "truth_generated_at_utc": "2026-12-18T05:20:06+00:00",
       "validation_status_label": "T+1最终完成",
       "prediction_timing_label": "9:25前冻结"
     },
@@ -10200,7 +10200,7 @@
       "actual_net_return": 0.0964463722397476,
       "exit_reason": "fixed_open_0930",
       "truth_source": "tushare_stk_auction_o",
-      "truth_generated_at_utc": "2026-12-17T20:01:01+00:00",
+      "truth_generated_at_utc": "2026-12-18T05:20:06+00:00",
       "validation_status_label": "T+1最终完成",
       "prediction_timing_label": "9:25前冻结"
     }
@@ -13923,7 +13923,7 @@
     "premarket_valid_rows": 7,
     "retrospective_rows": 0,
     "pending_rows": 0,
-    "generated_at_utc": "2026-12-17T20:01:01+00:00",
+    "generated_at_utc": "2026-12-18T05:20:06+00:00",
     "public_market_proxy": true,
     "execution_mode": "market_at_open_proxy",
     "market_open_fill_assumption": true,
@@ -13933,7 +13933,7 @@
   "observation_statistics": {
     "schema_version": "decision_observation_validation_v4_auction_truth",
     "status": "ok",
-    "generated_at_utc": "2026-12-17T20:01:02+00:00",
+    "generated_at_utc": "2026-12-18T05:20:08+00:00",
     "validation_start_exec_date": "20260721",
     "validation_mode": "market_at_open_proxy",
     "market_open_fill_assumption": true,
