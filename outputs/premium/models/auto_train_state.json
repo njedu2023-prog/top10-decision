@@ -1,5 +1,5 @@
 {
-  "checked_at_utc": "2026-12-21T11:58:03.214120+00:00",
+  "checked_at_utc": "2026-12-21T22:05:59.307846+00:00",
   "attempted_n_days": 182,
   "attempted_t_days": 182,
   "attempted_t1_days": 131,
@@ -7,9 +7,9 @@
   "matured_n_days": 182,
   "matured_t_days": 182,
   "matured_t1_days": 131,
-  "new_n_days": 5,
-  "new_t_days": 5,
-  "new_t1_days": 5,
+  "new_n_days": 0,
+  "new_t_days": 0,
+  "new_t1_days": 0,
   "truth_fingerprint": "915573a0c77fa8c62c2eca8a520001943871d8129864a171016873af32238497",
   "truth_fingerprint_files": 133,
   "truth_fingerprint_rows": 16269,
@@ -18,9 +18,10 @@
   "truth_snapshot_upgrade": false,
   "gate_version": "premium_target_gate_v4_walkforward_provenance",
   "contract_upgrade": false,
-  "decision": "trained",
+  "decision": "skip_no_increment",
   "trained": false,
   "reason": "validation_not_pass:days=40;samples=2536;raw_mae=0.06186993339419839;plus_mae=0.0628680114063953;improve_rate=0.472397476340694;raw_daily_ic=0.006917954428762954;plus_daily_ic=-0.014231122634980825;bias=0.0019427031413752735",
   "n_samples": 7335,
-  "n_days": 131
+  "n_days": 131,
+  "previous_n_days": 182
 }
