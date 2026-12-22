@@ -19,7 +19,7 @@
       "reason": "empty"
     },
     {
-      "ts_code": "000796.SZ",
+      "ts_code": "002368.SZ",
       "reason": "empty"
     },
     {
@@ -35,7 +35,23 @@
       "reason": "empty"
     },
     {
-      "ts_code": "002368.SZ",
+      "ts_code": "000796.SZ",
+      "reason": "empty"
+    },
+    {
+      "ts_code": "603578.SH",
+      "reason": "empty"
+    },
+    {
+      "ts_code": "000736.SZ",
+      "reason": "empty"
+    },
+    {
+      "ts_code": "603777.SH",
+      "reason": "empty"
+    },
+    {
+      "ts_code": "001311.SZ",
       "reason": "empty"
     },
     {
@@ -47,26 +63,6 @@
       "reason": "empty"
     },
     {
-      "ts_code": "000736.SZ",
-      "reason": "empty"
-    },
-    {
-      "ts_code": "001311.SZ",
-      "reason": "empty"
-    },
-    {
-      "ts_code": "603777.SH",
-      "reason": "empty"
-    },
-    {
-      "ts_code": "603578.SH",
-      "reason": "empty"
-    },
-    {
-      "ts_code": "002045.SZ",
-      "reason": "empty"
-    },
-    {
       "ts_code": "603956.SH",
       "reason": "empty"
     },
@@ -75,11 +71,15 @@
       "reason": "empty"
     },
     {
-      "ts_code": "002530.SZ",
+      "ts_code": "002045.SZ",
       "reason": "empty"
     },
     {
       "ts_code": "603895.SH",
+      "reason": "empty"
+    },
+    {
+      "ts_code": "002530.SZ",
       "reason": "empty"
     },
     {
