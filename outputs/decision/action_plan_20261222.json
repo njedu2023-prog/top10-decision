@@ -17381,21 +17381,106 @@
     },
     "t": {
       "trade_date": "20261222",
-      "available": false,
-      "status": "DAILY_CLOSE_UNAVAILABLE",
+      "available": true,
+      "status": "FINAL_CLOSE",
       "scope": "all_a_share_daily_close",
-      "stock_count": 0,
-      "return_coverage": 0.0,
-      "up_count": 0,
-      "down_count": 0,
-      "flat_count": 0,
-      "limit_up_count": 0,
-      "classified_limit_up_count": 0,
-      "industry_top10": [],
-      "industry_counts": {},
-      "raw_close_available": false,
-      "coverage_against_d": 0.0,
-      "maturity_status": "WAITING_T_CLOSE"
+      "stock_count": 5575,
+      "return_coverage": 1.0,
+      "up_count": 1081,
+      "down_count": 4404,
+      "flat_count": 90,
+      "limit_up_count": 31,
+      "classified_limit_up_count": 31,
+      "industry_top10": [
+        {
+          "rank": 1,
+          "industry": "汽车零部件",
+          "limit_up_count": 6,
+          "share": 0.1935483870967742
+        },
+        {
+          "rank": 2,
+          "industry": "休闲食品",
+          "limit_up_count": 2,
+          "share": 0.06451612903225806
+        },
+        {
+          "rank": 3,
+          "industry": "农化制品",
+          "limit_up_count": 2,
+          "share": 0.06451612903225806
+        },
+        {
+          "rank": 4,
+          "industry": "调味发酵",
+          "limit_up_count": 2,
+          "share": 0.06451612903225806
+        },
+        {
+          "rank": 5,
+          "industry": "IT服务Ⅱ",
+          "limit_up_count": 1,
+          "share": 0.03225806451612903
+        },
+        {
+          "rank": 6,
+          "industry": "其他电源",
+          "limit_up_count": 1,
+          "share": 0.03225806451612903
+        },
+        {
+          "rank": 7,
+          "industry": "军工电子",
+          "limit_up_count": 1,
+          "share": 0.03225806451612903
+        },
+        {
+          "rank": 8,
+          "industry": "化学制药",
+          "limit_up_count": 1,
+          "share": 0.03225806451612903
+        },
+        {
+          "rank": 9,
+          "industry": "半导体",
+          "limit_up_count": 1,
+          "share": 0.03225806451612903
+        },
+        {
+          "rank": 10,
+          "industry": "家居用品",
+          "limit_up_count": 1,
+          "share": 0.03225806451612903
+        }
+      ],
+      "industry_counts": {
+        "汽车零部件": 6,
+        "休闲食品": 2,
+        "农化制品": 2,
+        "调味发酵": 2,
+        "IT服务Ⅱ": 1,
+        "其他电源": 1,
+        "军工电子": 1,
+        "化学制药": 1,
+        "半导体": 1,
+        "家居用品": 1,
+        "家电零部": 1,
+        "房地产开发": 1,
+        "房地产服务": 1,
+        "旅游及景": 1,
+        "橡胶": 1,
+        "炼化及贸": 1,
+        "燃气Ⅱ": 1,
+        "电池": 1,
+        "装修装饰": 1,
+        "计算机设": 1,
+        "通用设备": 1,
+        "金属新材": 1,
+        "铁路公路": 1
+      },
+      "raw_close_available": true,
+      "coverage_against_d": 1.0,
+      "maturity_status": "FINAL_T_CLOSE"
     }
   },
   "observation_validation": {
