@@ -15,7 +15,7 @@
   "auction_truth_path": "",
   "failures": [
     {
-      "ts_code": "000525.SZ",
+      "ts_code": "605118.SH",
       "reason": "empty"
     },
     {
@@ -23,7 +23,7 @@
       "reason": "empty"
     },
     {
-      "ts_code": "002482.SZ",
+      "ts_code": "000525.SZ",
       "reason": "empty"
     },
     {
@@ -31,7 +31,7 @@
       "reason": "empty"
     },
     {
-      "ts_code": "605118.SH",
+      "ts_code": "002482.SZ",
       "reason": "empty"
     },
     {
@@ -63,11 +63,11 @@
       "reason": "empty"
     },
     {
-      "ts_code": "603755.SH",
+      "ts_code": "603196.SH",
       "reason": "empty"
     },
     {
-      "ts_code": "603196.SH",
+      "ts_code": "603755.SH",
       "reason": "empty"
     },
     {
@@ -79,19 +79,19 @@
       "reason": "empty"
     },
     {
-      "ts_code": "603069.SH",
-      "reason": "empty"
-    },
-    {
       "ts_code": "002918.SZ",
       "reason": "empty"
     },
     {
-      "ts_code": "603677.SH",
+      "ts_code": "603069.SH",
       "reason": "empty"
     },
     {
       "ts_code": "002366.SZ",
+      "reason": "empty"
+    },
+    {
+      "ts_code": "603677.SH",
       "reason": "empty"
     }
   ],
