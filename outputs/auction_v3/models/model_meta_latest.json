@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-24T06:05:16+00:00",
+  "generated_at_utc": "2026-12-24T12:16:00+00:00",
   "model_version": "auction_v13_five_year_promotion_blend_oos_1",
   "model_artifact_sha256": "7b00b5ccb4dad0b56631861d0531909d0951aee23397e45f3004b9be2c91913f",
   "ready": true,
@@ -2836,8 +2836,8 @@
       "path": "outputs/auction_v3/verification/verify_latest.csv",
       "metrics": {
         "status": "ok",
-        "generated_at_utc": "2026-12-24T06:03:38+00:00",
-        "frozen_predictions": 6584,
+        "generated_at_utc": "2026-12-24T12:15:56+00:00",
+        "frozen_predictions": 6642,
         "selected_predictions": 0,
         "verified_trades": 0,
         "pending_or_no_fill": 0,
@@ -2855,8 +2855,8 @@
         "forecast_mae": null,
         "direction_accuracy": null,
         "risk_prediction_accuracy": null,
-        "correct_rejection_rate": 0.5855606759,
-        "missed_opportunity_rate": 0.4133640553,
+        "correct_rejection_rate": 0.5853844978,
+        "missed_opportunity_rate": 0.4133924476,
         "rolling_trade_windows": {
           "20": {
             "trades": 0,
@@ -2881,7 +2881,7 @@
       "metrics": {
         "schema_version": "decision_observation_validation_v4_auction_truth",
         "status": "ok",
-        "generated_at_utc": "2026-12-24T06:03:41+00:00",
+        "generated_at_utc": "2026-12-24T12:16:00+00:00",
         "validation_start_exec_date": "20260721",
         "validation_mode": "market_at_open_proxy",
         "market_open_fill_assumption": true,
@@ -2889,50 +2889,50 @@
         "performance_scope": "premarket_valid_predictions_only",
         "prediction_deadline": "T 09:25 Asia/Shanghai",
         "top_n": 10,
-        "observation_dates": 107,
-        "observation_rows": 906,
-        "t_validated_rows": 902,
-        "t_pending_rows": 4,
-        "premarket_valid_rows": 881,
-        "premarket_validated_rows": 877,
+        "observation_dates": 108,
+        "observation_rows": 914,
+        "t_validated_rows": 906,
+        "t_pending_rows": 8,
+        "premarket_valid_rows": 889,
+        "premarket_validated_rows": 881,
         "retrospective_truth_rows": 25,
         "unknown_timing_truth_rows": 0,
-        "official_auction_truth_rows": 765,
+        "official_auction_truth_rows": 769,
         "minute_proxy_truth_rows": 0,
         "daily_open_proxy_truth_rows": 0,
-        "market_positive_rate": 0.5753424658,
-        "mean_market_daily_return": 0.0206083699,
+        "market_positive_rate": 0.575,
+        "mean_market_daily_return": 0.0206238239,
         "median_market_daily_return": 0.021899,
-        "fillable_rows": 876,
-        "market_filled_rows": 876,
-        "observation_fill_rate": 0.9988597491,
-        "display_limit_met_rows": 335,
-        "above_display_limit_rows": 541,
-        "display_limit_met_rate": 0.3824200913,
-        "mean_open_vs_display_limit": 0.0207066144,
-        "mean_t_observation_return": -0.0039478368,
+        "fillable_rows": 880,
+        "market_filled_rows": 880,
+        "observation_fill_rate": 0.9988649262,
+        "display_limit_met_rows": 336,
+        "above_display_limit_rows": 544,
+        "display_limit_met_rate": 0.3818181818,
+        "mean_open_vs_display_limit": 0.0208474968,
+        "mean_t_observation_return": -0.0038860453,
         "median_t_observation_return": 0.0,
-        "continuation_hits": 292,
-        "continuation_samples": 876,
-        "continuation_hit_rate": 0.3333333333,
-        "continuation_hit_rate_95ci_low": 0.3029038365,
-        "continuation_hit_rate_95ci_high": 0.3652181904,
-        "final_verified_trades": 864,
-        "final_win_rate": 0.4305555556,
-        "final_win_rate_95ci_low": 0.3979181327,
-        "final_win_rate_95ci_high": 0.4638077635,
-        "mean_final_net_return": -0.0112293786,
-        "median_final_net_return": -0.0131064453,
+        "continuation_hits": 293,
+        "continuation_samples": 880,
+        "continuation_hit_rate": 0.3329545455,
+        "continuation_hit_rate_95ci_low": 0.3026028235,
+        "continuation_hit_rate_95ci_high": 0.3647583338,
+        "final_verified_trades": 874,
+        "final_win_rate": 0.4302059497,
+        "final_win_rate_95ci_low": 0.3977579929,
+        "final_win_rate_95ci_high": 0.4632647479,
+        "mean_final_net_return": -0.0112764308,
+        "median_final_net_return": -0.0133520459,
         "worst_final_net_return": -0.3640890411,
-        "tail_10pct_mean_return": -0.161190322,
-        "profit_factor": 0.7197569167,
-        "matured_portfolio_dates": 102,
-        "equal_slot_cumulative_return": -0.7148075284,
+        "tail_10pct_mean_return": -0.1607234654,
+        "profit_factor": 0.7181927035,
+        "matured_portfolio_dates": 103,
+        "equal_slot_cumulative_return": -0.7191828765,
         "equal_slot_max_drawdown": -0.7285887524,
-        "equal_slot_mean_daily_return": -0.0113567945,
-        "latest_t_validated_exec_date": "20261223",
-        "latest_all_truth_exec_date": "20261223",
-        "latest_final_exec_date": "20261222",
+        "equal_slot_mean_daily_return": -0.0113954833,
+        "latest_t_validated_exec_date": "20261224",
+        "latest_all_truth_exec_date": "20261224",
+        "latest_final_exec_date": "20261223",
         "daily_portfolio": [
           {
             "exec_date": "20260722",
@@ -3647,19 +3647,26 @@
             "filled_slots": 7,
             "equal_slot_net_return": -0.0169443355,
             "nav": 0.2851924716
+          },
+          {
+            "exec_date": "20261223",
+            "observation_slots": 10,
+            "filled_slots": 10,
+            "equal_slot_net_return": -0.0153417376,
+            "nav": 0.2808171235
           }
         ],
         "all_truth_summary": {
-          "t_validated_rows": 902,
-          "fillable_rows": 901,
-          "final_verified_trades": 889,
-          "final_win_rate": 0.4251968504,
-          "mean_final_net_return": -0.0121225534
+          "t_validated_rows": 906,
+          "fillable_rows": 905,
+          "final_verified_trades": 899,
+          "final_win_rate": 0.424916574,
+          "mean_final_net_return": -0.0121583619
         },
         "stage_2_to_3": {
-          "samples": 666,
-          "hits": 206,
-          "hit_rate": 0.3093093093
+          "samples": 670,
+          "hits": 207,
+          "hit_rate": 0.3089552239
         },
         "stage_3_to_4": {
           "samples": 210,
@@ -3670,68 +3677,68 @@
           "start_signal_date": "20260807",
           "rank_field": "promotion_rank",
           "rank_value": 1,
-          "samples": 90,
+          "samples": 91,
           "hits": 49,
-          "hit_rate": 0.5444444444
+          "hit_rate": 0.5384615385
         },
         "top3_continuation": {
-          "samples": 306,
-          "hits": 72,
-          "hit_rate": 0.2352941176
+          "samples": 309,
+          "hits": 73,
+          "hit_rate": 0.2362459547
         },
         "top10_continuation": {
-          "samples": 876,
-          "hits": 292,
-          "hit_rate": 0.3333333333
+          "samples": 880,
+          "hits": 293,
+          "hit_rate": 0.3329545455
         },
         "path_performance": {
           "ACCELERATION_CONSENSUS": {
             "label": "加速一致",
-            "t_validated_rows": 218,
-            "continuation_hit_rate": 0.4449541284,
-            "final_verified_trades": 217,
-            "mean_final_net_return": -0.0077045494,
-            "win_rate": 0.4470046083
+            "t_validated_rows": 219,
+            "continuation_hit_rate": 0.4429223744,
+            "final_verified_trades": 218,
+            "mean_final_net_return": -0.007900881,
+            "win_rate": 0.4449541284
           },
           "DIVERGENCE_RESEAL": {
             "label": "分歧回封",
             "t_validated_rows": 201,
             "continuation_hit_rate": 0.2487562189,
-            "final_verified_trades": 196,
-            "mean_final_net_return": -0.0093891536,
-            "win_rate": 0.4336734694
+            "final_verified_trades": 200,
+            "mean_final_net_return": -0.0095137194,
+            "win_rate": 0.435
           },
           "MIXED": {
             "label": "路径混合",
-            "t_validated_rows": 105,
-            "continuation_hit_rate": 0.2761904762,
-            "final_verified_trades": 104,
-            "mean_final_net_return": -0.0064178976,
-            "win_rate": 0.4903846154
+            "t_validated_rows": 106,
+            "continuation_hit_rate": 0.2830188679,
+            "final_verified_trades": 105,
+            "mean_final_net_return": -0.0055742848,
+            "win_rate": 0.4952380952
           },
           "STABLE_STRONG": {
             "label": "持续强势",
-            "t_validated_rows": 132,
-            "continuation_hit_rate": 0.4198473282,
-            "final_verified_trades": 129,
-            "mean_final_net_return": -0.0194105023,
-            "win_rate": 0.4031007752
+            "t_validated_rows": 133,
+            "continuation_hit_rate": 0.4166666667,
+            "final_verified_trades": 131,
+            "mean_final_net_return": -0.0186917152,
+            "win_rate": 0.4045801527
           },
           "STRONG_TO_WEAK": {
             "label": "强转弱",
             "t_validated_rows": 92,
             "continuation_hit_rate": 0.2391304348,
-            "final_verified_trades": 91,
-            "mean_final_net_return": -0.006516501,
-            "win_rate": 0.4175824176
+            "final_verified_trades": 92,
+            "mean_final_net_return": -0.0077429079,
+            "win_rate": 0.4130434783
           },
           "WEAK_TO_STRONG": {
             "label": "弱转强",
-            "t_validated_rows": 106,
-            "continuation_hit_rate": 0.2830188679,
-            "final_verified_trades": 105,
-            "mean_final_net_return": -0.0133444457,
-            "win_rate": 0.4
+            "t_validated_rows": 107,
+            "continuation_hit_rate": 0.2803738318,
+            "final_verified_trades": 106,
+            "mean_final_net_return": -0.0137713694,
+            "win_rate": 0.3962264151
           },
           "INSUFFICIENT": {
             "label": "路径数据不足",
@@ -3746,23 +3753,23 @@
           "20": {
             "portfolio_dates": 20,
             "filled_trades": 179,
-            "mean_net_return": -0.0053361037,
-            "win_rate": 0.4413407821,
-            "equal_slot_cumulative_return": -0.1177711885
+            "mean_net_return": -0.0035505092,
+            "win_rate": 0.4581005587,
+            "equal_slot_cumulative_return": -0.0881731656
           },
           "60": {
             "portfolio_dates": 60,
             "filled_trades": 505,
-            "mean_net_return": -0.0174636964,
-            "win_rate": 0.3940594059,
-            "equal_slot_cumulative_return": -0.6627076574
+            "mean_net_return": -0.0179216309,
+            "win_rate": 0.3900990099,
+            "equal_slot_cumulative_return": -0.670447531
           },
           "all": {
-            "portfolio_dates": 102,
-            "filled_trades": 864,
-            "mean_net_return": -0.0112293786,
-            "win_rate": 0.4305555556,
-            "equal_slot_cumulative_return": -0.7148075284
+            "portfolio_dates": 103,
+            "filled_trades": 874,
+            "mean_net_return": -0.0112764308,
+            "win_rate": 0.4302059497,
+            "equal_slot_cumulative_return": -0.7191828765
           }
         },
         "forward_shadow": {
@@ -3770,35 +3777,35 @@
           "start_signal_date": "20260728",
           "performance_scope": "premarket_frozen_trade_shadow_selected_only",
           "minimum_final_trades": 20,
-          "observed_signal_dates": 99,
-          "shadow_signal_dates": 99,
+          "observed_signal_dates": 100,
+          "shadow_signal_dates": 100,
           "shadow_signal_rate": 1.0,
-          "shadow_entries": 194,
-          "t_validated_entries": 192,
+          "shadow_entries": 196,
+          "t_validated_entries": 194,
           "pending_t_entries": 2,
           "pending_t1_entries": 2,
-          "finalized_entries": 190,
-          "final_verified_trades": 190,
-          "market_buyable_entries": 68,
-          "mean_final_net_return": -0.0085656863,
+          "finalized_entries": 192,
+          "final_verified_trades": 192,
+          "market_buyable_entries": 69,
+          "mean_final_net_return": -0.0083628807,
           "median_final_net_return": -0.0064612224,
-          "final_win_rate": 0.4578947368,
-          "final_win_rate_95ci_low": 0.3885868391,
-          "final_win_rate_95ci_high": 0.5288714791,
-          "profit_factor": 0.7954490015,
+          "final_win_rate": 0.4583333333,
+          "final_win_rate_95ci_low": 0.3893623769,
+          "final_win_rate_95ci_high": 0.5289388853,
+          "profit_factor": 0.799665327,
           "worst_final_net_return": -0.2745296736,
-          "tail_10pct_mean_return": -0.1713936105,
-          "realized_big_loss_rate": 0.4210526316,
-          "continuation_samples": 192,
+          "tail_10pct_mean_return": -0.1691273613,
+          "realized_big_loss_rate": 0.421875,
+          "continuation_samples": 194,
           "continuation_hits": 73,
-          "continuation_hit_rate": 0.3802083333,
-          "matured_portfolio_dates": 97,
-          "equal_slot_cumulative_return": -0.6203249685,
+          "continuation_hit_rate": 0.3762886598,
+          "matured_portfolio_dates": 98,
+          "equal_slot_cumulative_return": -0.6161851249,
           "equal_slot_max_drawdown": -0.7006648332,
-          "equal_slot_mean_daily_return": -0.007665982,
+          "equal_slot_mean_daily_return": -0.007476496,
           "longest_no_signal_streak": 0,
-          "latest_signal_date": "20261223",
-          "latest_final_signal_date": "20261221",
+          "latest_signal_date": "20261224",
+          "latest_final_signal_date": "20261222",
           "sample_sufficient": true,
           "daily_portfolio": [
             {
@@ -4479,19 +4486,45 @@
               "verified_trades": 2,
               "equal_slot_net_return": -0.0865938123,
               "nav": 0.3796750315
+            },
+            {
+              "signal_date": "20261222",
+              "shadow_slots": 2,
+              "verified_trades": 2,
+              "equal_slot_net_return": 0.0109036499,
+              "nav": 0.3838148751
             }
           ],
           "rows": [
             {
-              "signal_date": "20261223",
-              "expected_buy_date": "20261224",
-              "expected_exit_date": "20261225",
+              "signal_date": "20261224",
+              "expected_buy_date": "20261225",
+              "expected_exit_date": "20261228",
               "trade_rank": 1,
-              "ts_code": "000795.SZ",
-              "name": "英洛华",
-              "industry": "金属新材",
+              "ts_code": "002005.SZ",
+              "name": "德豪润达",
+              "industry": "小家电",
               "stage_transition": "2→3",
-              "path_label": "弱转强",
+              "path_label": "分歧回封",
+              "actual_open_price": null,
+              "actual_t_close": null,
+              "observation_t_return": null,
+              "continuation_limit_up_hit": null,
+              "actual_net_return": null,
+              "market_buyable_diagnostic": null,
+              "validation_status": "PENDING_T",
+              "validation_status_label": "等待T日收盘"
+            },
+            {
+              "signal_date": "20261224",
+              "expected_buy_date": "20261225",
+              "expected_exit_date": "20261228",
+              "trade_rank": 2,
+              "ts_code": "002104.SZ",
+              "name": "恒宝股份",
+              "industry": "通信设备",
+              "stage_transition": "2→3",
+              "path_label": "路径混合",
               "actual_open_price": null,
               "actual_t_close": null,
               "observation_t_return": null,
@@ -4505,20 +4538,39 @@
               "signal_date": "20261223",
               "expected_buy_date": "20261224",
               "expected_exit_date": "20261225",
+              "trade_rank": 1,
+              "ts_code": "000795.SZ",
+              "name": "英洛华",
+              "industry": "金属新材",
+              "stage_transition": "2→3",
+              "path_label": "弱转强",
+              "actual_open_price": 9.56,
+              "actual_t_close": 10.62,
+              "observation_t_return": 0.1108786611,
+              "continuation_limit_up_hit": 0.0,
+              "actual_net_return": null,
+              "market_buyable_diagnostic": 0.0,
+              "validation_status": "PENDING_T1",
+              "validation_status_label": "等待T+1"
+            },
+            {
+              "signal_date": "20261223",
+              "expected_buy_date": "20261224",
+              "expected_exit_date": "20261225",
               "trade_rank": 2,
               "ts_code": "603696.SH",
               "name": "安记食品",
               "industry": "调味发酵",
               "stage_transition": "2→3",
               "path_label": "持续强势",
-              "actual_open_price": null,
-              "actual_t_close": null,
-              "observation_t_return": null,
-              "continuation_limit_up_hit": null,
+              "actual_open_price": 14.7,
+              "actual_t_close": 14.86,
+              "observation_t_return": 0.0108843537,
+              "continuation_limit_up_hit": 0.0,
               "actual_net_return": null,
-              "market_buyable_diagnostic": null,
-              "validation_status": "PENDING_T",
-              "validation_status_label": "等待T日收盘"
+              "market_buyable_diagnostic": 1.0,
+              "validation_status": "PENDING_T1",
+              "validation_status_label": "等待T+1"
             },
             {
               "signal_date": "20261222",
@@ -4534,10 +4586,10 @@
               "actual_t_close": 1.1,
               "observation_t_return": 0.0377358491,
               "continuation_limit_up_hit": 0.0,
-              "actual_net_return": null,
+              "actual_net_return": 0.0804056604,
               "market_buyable_diagnostic": 1.0,
-              "validation_status": "PENDING_T1",
-              "validation_status_label": "等待T+1"
+              "validation_status": "FINAL_VERIFIED",
+              "validation_status_label": "已完成"
             },
             {
               "signal_date": "20261222",
@@ -4553,10 +4605,10 @@
               "actual_t_close": 5.89,
               "observation_t_return": -0.0344262295,
               "continuation_limit_up_hit": 0.0,
-              "actual_net_return": null,
+              "actual_net_return": -0.0585983607,
               "market_buyable_diagnostic": 0.0,
-              "validation_status": "PENDING_T1",
-              "validation_status_label": "等待T+1"
+              "validation_status": "FINAL_VERIFIED",
+              "validation_status_label": "已完成"
             },
             {
               "signal_date": "20261221",
@@ -8176,7 +8228,7 @@
       "path": "outputs/auction_v3/verification/manual_actual_latest.csv",
       "metrics": {
         "schema_version": "decision_manual_actual_v1",
-        "generated_at_utc": "2026-12-24T06:03:38+00:00",
+        "generated_at_utc": "2026-12-24T12:15:56+00:00",
         "truth_source": "manual_actual",
         "trades": 0,
         "win_rate": null,
@@ -8211,138 +8263,138 @@
     }
   },
   "current_market_sentiment": {
-    "market_equal_weight_return": -0.0184109155,
-    "market_down_ratio": 0.8204719388,
-    "market_strong_up_ratio": 0.0162627551,
-    "market_strong_down_ratio": 0.0691964286,
-    "market_limit_up_count_log": 3.5263605246,
-    "market_limit_down_count_log": 3.4965075615,
-    "market_limit_up_down_log_ratio": 0.0298529631,
-    "market_failed_limit_up_rate": 0.4310344828,
-    "market_reseal_rate": 0.6,
-    "market_prev_limit_up_mean_return": 0.0158293939,
-    "market_prev_limit_up_positive_rate": 0.6060606061,
-    "market_prev_limit_up_open_gap_mean": 0.0105957978,
-    "market_focus_promotion_rate": 0.0,
-    "market_limit_up_industry_concentration": 0.0533333333,
-    "market_limit_up_amount_top3_share": 0.4443900405,
-    "market_amount_ratio_5d": 0.9676072119,
-    "market_sentiment_score": 0.3369904017,
-    "market_sentiment_delta": -0.0433614812,
+    "market_equal_weight_return": 0.0010744373,
+    "market_down_ratio": 0.5228215768,
+    "market_strong_up_ratio": 0.0408554102,
+    "market_strong_down_ratio": 0.0210660709,
+    "market_limit_up_count_log": 4.1431347264,
+    "market_limit_down_count_log": 2.9444389792,
+    "market_limit_up_down_log_ratio": 1.1986957472,
+    "market_failed_limit_up_rate": 0.2619047619,
+    "market_reseal_rate": 0.5344827586,
+    "market_prev_limit_up_mean_return": 0.0187805152,
+    "market_prev_limit_up_positive_rate": 0.5757575758,
+    "market_prev_limit_up_open_gap_mean": 0.0179063236,
+    "market_focus_promotion_rate": 0.2,
+    "market_limit_up_industry_concentration": 0.0671819263,
+    "market_limit_up_amount_top3_share": 0.2517193551,
+    "market_amount_ratio_5d": 0.879409411,
+    "market_sentiment_score": 0.464948015,
+    "market_sentiment_delta": 0.1279576132,
     "market_sentiment_coverage": 1.0,
-    "market_sentiment_acceleration": 0.2605536086,
-    "market_sentiment_regime_code": "EBB",
-    "market_sentiment_regime_label": "退潮",
-    "market_sentiment_breadth_score": 0.1870209022,
-    "market_sentiment_limit_ecology_score": 0.483573137,
-    "market_sentiment_promotion_score": 0.0,
-    "market_sentiment_profit_effect_score": 0.6374006061,
-    "market_sentiment_liquidity_score": 0.4352144238,
-    "market_eligible_stock_count": 3136.0,
-    "market_limit_up_count": 33.0,
-    "market_limit_down_count": 32.0,
-    "market_touched_up_count": 58.0,
-    "market_failed_limit_up_count": 25.0,
-    "market_reseal_count": 18.0,
+    "market_sentiment_acceleration": 0.1713190945,
+    "market_sentiment_regime_code": "REPAIR",
+    "market_sentiment_regime_label": "修复",
+    "market_sentiment_breadth_score": 0.4995792989,
+    "market_sentiment_limit_ecology_score": 0.6420187134,
+    "market_sentiment_promotion_score": 0.2,
+    "market_sentiment_profit_effect_score": 0.6429861212,
+    "market_sentiment_liquidity_score": 0.2588188221,
+    "market_eligible_stock_count": 3133.0,
+    "market_limit_up_count": 62.0,
+    "market_limit_down_count": 18.0,
+    "market_touched_up_count": 84.0,
+    "market_failed_limit_up_count": 22.0,
+    "market_reseal_count": 31.0,
     "market_prev_limit_up_sample": 33.0,
-    "market_2_to_3_promotion_rate": 0.0,
-    "market_2_to_3_promotion_samples": 9.0,
-    "market_3_to_4_promotion_rate": 0.0,
-    "market_3_to_4_promotion_samples": 1.0,
-    "market_focus_promotion_samples": 10.0,
+    "market_2_to_3_promotion_rate": 0.2,
+    "market_2_to_3_promotion_samples": 5.0,
+    "market_3_to_4_promotion_rate": null,
+    "market_3_to_4_promotion_samples": 0.0,
+    "market_focus_promotion_samples": 5.0,
     "market_max_streak": 5.0,
     "market_limit_up_industry_top10": [
       {
         "rank": 1,
-        "industry": "家居用品",
-        "limit_up_count": 3,
-        "share": 0.1
+        "industry": "汽车零部件",
+        "limit_up_count": 9,
+        "share": 0.15517241379310345
       },
       {
         "rank": 2,
-        "industry": "汽车零部件",
-        "limit_up_count": 3,
-        "share": 0.1
+        "industry": "通用设备",
+        "limit_up_count": 9,
+        "share": 0.15517241379310345
       },
       {
         "rank": 3,
-        "industry": "包装印刷",
-        "limit_up_count": 2,
-        "share": 0.06666666666666667
+        "industry": "专用设备",
+        "limit_up_count": 3,
+        "share": 0.05172413793103448
       },
       {
         "rank": 4,
-        "industry": "小家电",
-        "limit_up_count": 2,
-        "share": 0.06666666666666667
+        "industry": "通信设备",
+        "limit_up_count": 3,
+        "share": 0.05172413793103448
       },
       {
         "rank": 5,
-        "industry": "通信设备",
+        "industry": "医疗服务",
         "limit_up_count": 2,
-        "share": 0.06666666666666667
+        "share": 0.034482758620689655
       },
       {
         "rank": 6,
-        "industry": "IT服务Ⅱ",
-        "limit_up_count": 1,
-        "share": 0.03333333333333333
+        "industry": "消费电子",
+        "limit_up_count": 2,
+        "share": 0.034482758620689655
       },
       {
         "rank": 7,
-        "industry": "军工电子",
-        "limit_up_count": 1,
-        "share": 0.03333333333333333
+        "industry": "照明设备",
+        "limit_up_count": 2,
+        "share": 0.034482758620689655
       },
       {
         "rank": 8,
-        "industry": "农产品加",
-        "limit_up_count": 1,
-        "share": 0.03333333333333333
+        "industry": "自动化设",
+        "limit_up_count": 2,
+        "share": 0.034482758620689655
       },
       {
         "rank": 9,
-        "industry": "医疗器械",
-        "limit_up_count": 1,
-        "share": 0.03333333333333333
+        "industry": "计算机设",
+        "limit_up_count": 2,
+        "share": 0.034482758620689655
       },
       {
         "rank": 10,
-        "industry": "医药商业",
-        "limit_up_count": 1,
-        "share": 0.03333333333333333
+        "industry": "软件开发",
+        "limit_up_count": 2,
+        "share": 0.034482758620689655
       }
     ],
     "market_limit_up_industry_top5": [
       {
         "rank": 1,
-        "industry": "家居用品",
-        "limit_up_count": 3,
-        "share": 0.1
+        "industry": "汽车零部件",
+        "limit_up_count": 9,
+        "share": 0.15517241379310345
       },
       {
         "rank": 2,
-        "industry": "汽车零部件",
-        "limit_up_count": 3,
-        "share": 0.1
+        "industry": "通用设备",
+        "limit_up_count": 9,
+        "share": 0.15517241379310345
       },
       {
         "rank": 3,
-        "industry": "包装印刷",
-        "limit_up_count": 2,
-        "share": 0.06666666666666667
+        "industry": "专用设备",
+        "limit_up_count": 3,
+        "share": 0.05172413793103448
       },
       {
         "rank": 4,
-        "industry": "小家电",
-        "limit_up_count": 2,
-        "share": 0.06666666666666667
+        "industry": "通信设备",
+        "limit_up_count": 3,
+        "share": 0.05172413793103448
       },
       {
         "rank": 5,
-        "industry": "通信设备",
+        "industry": "医疗服务",
         "limit_up_count": 2,
-        "share": 0.06666666666666667
+        "share": 0.034482758620689655
       }
     ]
   },
@@ -8368,7 +8420,7 @@
   },
   "backtest_gate": {
     "status": "ok",
-    "generated_at_utc": "2026-12-24T06:01:34+00:00",
+    "generated_at_utc": "2026-12-24T12:11:42+00:00",
     "model_version": "auction_v13_five_year_promotion_blend_oos_1",
     "history_dates": 715,
     "oos_dates": 544,
@@ -12416,11 +12468,12 @@
   "universe_eligibility": {
     "rule": "a_share_price_limit_le_10_v2",
     "max_allowed_limit_pct": 10.0,
-    "input_rows": 32,
-    "eligible_rows": 30,
-    "rejected_rows": 2,
+    "input_rows": 63,
+    "eligible_rows": 58,
+    "rejected_rows": 5,
     "rejected_reasons": {
-      "excluded_limit_gt_10:20.00%:growth_board_20pct": 2
+      "excluded_limit_gt_10:20.00%:growth_board_20pct": 4,
+      "excluded_limit_gt_10:20.00%:star_market_20pct": 1
     }
   },
   "contract": {
