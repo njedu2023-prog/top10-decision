@@ -32,7 +32,7 @@
   "post_release_net_return_lcb": 0.0,
   "release_d_date": "20260807",
   "fill_auc": 0.7320318896789485,
-  "fill_brier": 0.1823122129978218,
+  "fill_brier": 0.18231221299782208,
   "fill_baseline_brier": 0.22104199430723037,
   "profit_rank_ic": 0.020211640211640215,
   "positive_fold_rate": 0.0,
