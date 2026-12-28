@@ -1,7 +1,7 @@
 {
   "status": "ok",
-  "generated_at_utc": "2026-12-28T06:19:44+00:00",
-  "frozen_predictions": 6665,
+  "generated_at_utc": "2026-12-28T11:57:21+00:00",
+  "frozen_predictions": 6706,
   "selected_predictions": 0,
   "verified_trades": 0,
   "pending_or_no_fill": 0,
@@ -19,8 +19,8 @@
   "forecast_mae": null,
   "direction_accuracy": null,
   "risk_prediction_accuracy": null,
-  "correct_rejection_rate": 0.5852359209,
-  "missed_opportunity_rate": 0.4135464231,
+  "correct_rejection_rate": 0.5873566687,
+  "missed_opportunity_rate": 0.4114363307,
   "rolling_trade_windows": {
     "20": {
       "trades": 0,
