@@ -12718,21 +12718,113 @@
     },
     "t": {
       "trade_date": "20261228",
-      "available": false,
-      "status": "DAILY_CLOSE_UNAVAILABLE",
+      "available": true,
+      "status": "FINAL_CLOSE",
       "scope": "all_a_share_daily_close",
-      "stock_count": 0,
-      "return_coverage": 0.0,
-      "up_count": 0,
-      "down_count": 0,
-      "flat_count": 0,
-      "limit_up_count": 0,
-      "classified_limit_up_count": 0,
-      "industry_top10": [],
-      "industry_counts": {},
-      "raw_close_available": false,
-      "coverage_against_d": 0.0,
-      "maturity_status": "WAITING_T_CLOSE"
+      "stock_count": 5575,
+      "return_coverage": 1.0,
+      "up_count": 2030,
+      "down_count": 3355,
+      "flat_count": 190,
+      "limit_up_count": 45,
+      "classified_limit_up_count": 45,
+      "industry_top10": [
+        {
+          "rank": 1,
+          "industry": "专用设备",
+          "limit_up_count": 4,
+          "share": 0.08888888888888889
+        },
+        {
+          "rank": 2,
+          "industry": "通用设备",
+          "limit_up_count": 4,
+          "share": 0.08888888888888889
+        },
+        {
+          "rank": 3,
+          "industry": "电池",
+          "limit_up_count": 3,
+          "share": 0.06666666666666667
+        },
+        {
+          "rank": 4,
+          "industry": "通信设备",
+          "limit_up_count": 3,
+          "share": 0.06666666666666667
+        },
+        {
+          "rank": 5,
+          "industry": "IT服务Ⅱ",
+          "limit_up_count": 2,
+          "share": 0.044444444444444446
+        },
+        {
+          "rank": 6,
+          "industry": "塑料",
+          "limit_up_count": 2,
+          "share": 0.044444444444444446
+        },
+        {
+          "rank": 7,
+          "industry": "消费电子",
+          "limit_up_count": 2,
+          "share": 0.044444444444444446
+        },
+        {
+          "rank": 8,
+          "industry": "电力",
+          "limit_up_count": 2,
+          "share": 0.044444444444444446
+        },
+        {
+          "rank": 9,
+          "industry": "电子化学",
+          "limit_up_count": 2,
+          "share": 0.044444444444444446
+        },
+        {
+          "rank": 10,
+          "industry": "元件",
+          "limit_up_count": 1,
+          "share": 0.022222222222222223
+        }
+      ],
+      "industry_counts": {
+        "专用设备": 4,
+        "通用设备": 4,
+        "电池": 3,
+        "通信设备": 3,
+        "IT服务Ⅱ": 2,
+        "塑料": 2,
+        "消费电子": 2,
+        "电力": 2,
+        "电子化学": 2,
+        "元件": 1,
+        "其他电源": 1,
+        "化学制品": 1,
+        "化学制药": 1,
+        "化学原料": 1,
+        "医疗器械": 1,
+        "多元金融": 1,
+        "房地产开发": 1,
+        "服装家纺": 1,
+        "汽车零部件": 1,
+        "环保设备": 1,
+        "环境治理": 1,
+        "玻璃玻纤": 1,
+        "种植业": 1,
+        "航空装备": 1,
+        "装修建材": 1,
+        "装修装饰": 1,
+        "软件开发": 1,
+        "造纸": 1,
+        "非金属材": 1,
+        "风电设备": 1
+      },
+      "raw_close_available": true,
+      "coverage_against_d": 0.9996413842567689,
+      "maturity_status": "FINAL_T_CLOSE"
     }
   },
   "observation_validation": {
