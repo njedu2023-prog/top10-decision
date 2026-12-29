@@ -1,21 +1,21 @@
 {
-  "trade_date": "20261228",
-  "created_at_utc": "2026-12-28T23:21:04+00:00",
+  "trade_date": "20261229",
+  "created_at_utc": "2026-12-29T11:23:47+00:00",
   "source_repo": {
     "owner": "njedu2023-prog",
     "repo": "a-share-top3-data",
     "branch": "main"
   },
-  "requested_trade_date": null,
-  "resolved_trade_date": "20261228",
+  "requested_trade_date": "20261229",
+  "resolved_trade_date": "20261229",
   "raw_storage_pattern": "data/market/raw/{YYYY}/{YYYYMMDD}/{filename}",
   "raw_latest_pattern": "data/market/raw/latest/{filename}",
   "upstream_primary_pattern": "data/raw/{YYYY}/{YYYYMMDD}/{filename}",
-  "upstream_meta_url": "https://raw.githubusercontent.com/njedu2023-prog/a-share-top3-data/main/data/latest/_meta.json",
+  "upstream_meta_url": "https://raw.githubusercontent.com/njedu2023-prog/a-share-top3-data/main/data/raw/2026/20261229/_meta.json",
   "upstream_meta": {
-    "requested_trade_date": "20261228",
-    "resolved_trade_date": "20261228",
-    "generated_at_bj": "2026-12-28 19:10:29",
+    "requested_trade_date": "20261229",
+    "resolved_trade_date": "20261229",
+    "generated_at_bj": "2026-12-29 19:16:07",
     "jobs": [
       {
         "key": "limit_list_d",
@@ -23,11 +23,11 @@
         "allow_empty": true,
         "required": false,
         "kwargs": {
-          "trade_date": "20261228",
+          "trade_date": "20261229",
           "fields": "trade_date,ts_code,name,limit_type,close,up_limit,down_limit,open_times,fd_amount,first_time,last_time,limit_times,up_stat,industry,turnover_ratio,amount,float_mv,total_mv"
         },
         "status": "ok",
-        "rows": 106,
+        "rows": 90,
         "error": null
       },
       {
@@ -36,7 +36,7 @@
         "allow_empty": true,
         "required": false,
         "kwargs": {
-          "trade_date": "20261228",
+          "trade_date": "20261229",
           "fields": "trade_date,ts_code,name,open_times,first_time,last_time,fd_amount"
         },
         "status": "ok_empty",
@@ -49,11 +49,11 @@
         "allow_empty": false,
         "required": true,
         "kwargs": {
-          "trade_date": "20261228",
+          "trade_date": "20261229",
           "fields": "ts_code,trade_date,open,high,low,close,pre_close,vol,amount,pct_chg"
         },
         "status": "ok",
-        "rows": 5575,
+        "rows": 5576,
         "error": null
       },
       {
@@ -62,7 +62,7 @@
         "allow_empty": false,
         "required": true,
         "kwargs": {
-          "trade_date": "20261228",
+          "trade_date": "20261229",
           "fields": "ts_code,trade_date,up_limit,down_limit"
         },
         "status": "ok",
@@ -75,11 +75,11 @@
         "allow_empty": false,
         "required": true,
         "kwargs": {
-          "trade_date": "20261228",
+          "trade_date": "20261229",
           "fields": "ts_code,trade_date,turnover_rate,turnover_rate_f,volume_ratio,total_mv,float_mv"
         },
         "status": "ok",
-        "rows": 5575,
+        "rows": 5576,
         "error": null
       },
       {
@@ -102,12 +102,12 @@
         "allow_empty": true,
         "required": false,
         "kwargs": {
-          "start_date": "20261128",
-          "end_date": "20261228",
+          "start_date": "20261129",
+          "end_date": "20261229",
           "fields": "ts_code,name,start_date,end_date,change_reason"
         },
         "status": "ok",
-        "rows": 22,
+        "rows": 23,
         "error": null
       },
       {
@@ -116,10 +116,10 @@
         "allow_empty": true,
         "required": false,
         "kwargs": {
-          "trade_date": "20261228"
+          "trade_date": "20261229"
         },
         "status": "ok",
-        "rows": 78,
+        "rows": 96,
         "error": null
       },
       {
@@ -128,7 +128,7 @@
         "allow_empty": true,
         "required": false,
         "kwargs": {
-          "trade_date": "20261228"
+          "trade_date": "20261229"
         },
         "status": "ok",
         "rows": 1,
@@ -160,33 +160,33 @@
       },
       "limit_list_d_policy": {
         "policy": "CLOSE_EQ_UP_LIMIT",
-        "trade_date": "20261228",
-        "input_rows": 106,
-        "output_rows": 45,
+        "trade_date": "20261229",
+        "input_rows": 90,
+        "output_rows": 60,
         "used_daily_close": 0,
         "used_stk_limit": 1,
-        "filled_up_limit": 106,
-        "filled_down_limit": 106,
+        "filled_up_limit": 90,
+        "filled_down_limit": 90,
         "warn": ""
       },
       "limit_stage": {
         "source": "limit_list_d.limit_times",
-        "limit_list_rows": 45,
-        "limit_step_rows": 7,
-        "rows": 45,
-        "limit_times_nonnull": 44,
+        "limit_list_rows": 60,
+        "limit_step_rows": 10,
+        "rows": 60,
+        "limit_times_nonnull": 60,
         "missing_reason": ""
       },
       "hot_board_tags": {
         "hot_board_topn": 10,
         "hot_boards": 10,
-        "tagged": 45
+        "tagged": 60
       }
     },
     "limit_step": {
       "ok": true,
       "api_name": "limit_step",
-      "rows": 7,
+      "rows": 10,
       "columns": [
         "trade_date",
         "ts_code",
@@ -197,7 +197,7 @@
     "auction": {
       "enabled": true,
       "ok": true,
-      "rows": 5682,
+      "rows": 5681,
       "columns": [
         "ts_code",
         "trade_date",
@@ -206,7 +206,7 @@
         "amount"
       ],
       "error": "",
-      "feature_rows": 5682
+      "feature_rows": 5681
     },
     "minute": {
       "enabled": true,
@@ -219,25 +219,25 @@
       },
       "ok": true,
       "freq": "1min",
-      "wp_pre_candidates": 33,
+      "wp_pre_candidates": 56,
       "selection": {
         "policy": "preserve_legacy_selection_plus_required_limit_list",
         "configured_cap": 80,
         "legacy_selected_count": 80,
-        "required_count": 45,
-        "required_selected": 45,
-        "required_already_in_legacy": 45,
-        "required_added_beyond_cap": 0,
-        "preserved_nonrequired_count": 35,
-        "selected_count": 80
+        "required_count": 60,
+        "required_selected": 60,
+        "required_already_in_legacy": 24,
+        "required_added_beyond_cap": 36,
+        "preserved_nonrequired_count": 56,
+        "selected_count": 116
       },
-      "minute_end": "2026-12-28 15:00:00",
-      "symbols_requested": 80,
-      "symbols_success": 80,
+      "minute_end": "2026-12-29 15:00:00",
+      "symbols_requested": 116,
+      "symbols_success": 116,
       "symbols_failed": 0,
       "errors": [],
-      "fallback_symbol_query_count": 80,
-      "required_symbols_success": 45,
+      "fallback_symbol_query_count": 116,
+      "required_symbols_success": 60,
       "required_symbols_failed": 0,
       "required_failed_codes": [],
       "required_coverage_ratio": 1.0,
@@ -245,7 +245,7 @@
     },
     "intraday_features": {
       "ok": true,
-      "rows": 80,
+      "rows": 116,
       "columns": [
         "ts_code",
         "trade_date",
@@ -277,7 +277,7 @@
     },
     "realtime_snapshot": {
       "ok": true,
-      "rows": 80,
+      "rows": 116,
       "columns": [
         "ts_code",
         "trade_date",
@@ -303,13 +303,13 @@
       "required": true,
       "date_scoped": true,
       "success": true,
-      "source_url": "https://raw.githubusercontent.com/njedu2023-prog/a-share-top3-data/main/data/latest/daily.csv",
-      "source_trade_date": "20261228",
+      "source_url": "https://raw.githubusercontent.com/njedu2023-prog/a-share-top3-data/main/data/raw/2026/20261229/daily.csv",
+      "source_trade_date": "20261229",
       "status_code": 200,
       "error": "",
-      "dated_path": "data/market/raw/2026/20261228/daily.csv",
+      "dated_path": "data/market/raw/2026/20261229/daily.csv",
       "latest_path": "data/market/raw/latest/daily.csv",
-      "bytes": 410280
+      "bytes": 409329
     },
     {
       "name": "daily_basic",
@@ -317,13 +317,13 @@
       "required": true,
       "date_scoped": true,
       "success": true,
-      "source_url": "https://raw.githubusercontent.com/njedu2023-prog/a-share-top3-data/main/data/latest/daily_basic.csv",
-      "source_trade_date": "20261228",
+      "source_url": "https://raw.githubusercontent.com/njedu2023-prog/a-share-top3-data/main/data/raw/2026/20261229/daily_basic.csv",
+      "source_trade_date": "20261229",
       "status_code": 200,
       "error": "",
-      "dated_path": "data/market/raw/2026/20261228/daily_basic.csv",
+      "dated_path": "data/market/raw/2026/20261229/daily_basic.csv",
       "latest_path": "data/market/raw/latest/daily_basic.csv",
-      "bytes": 282014
+      "bytes": 281986
     },
     {
       "name": "hot_boards",
@@ -331,13 +331,13 @@
       "required": false,
       "date_scoped": true,
       "success": true,
-      "source_url": "https://raw.githubusercontent.com/njedu2023-prog/a-share-top3-data/main/data/latest/hot_boards.csv",
-      "source_trade_date": "20261228",
+      "source_url": "https://raw.githubusercontent.com/njedu2023-prog/a-share-top3-data/main/data/raw/2026/20261229/hot_boards.csv",
+      "source_trade_date": "20261229",
       "status_code": 200,
       "error": "",
-      "dated_path": "data/market/raw/2026/20261228/hot_boards.csv",
+      "dated_path": "data/market/raw/2026/20261229/hot_boards.csv",
       "latest_path": "data/market/raw/latest/hot_boards.csv",
-      "bytes": 279
+      "bytes": 309
     },
     {
       "name": "intraday_features",
@@ -345,13 +345,13 @@
       "required": false,
       "date_scoped": true,
       "success": true,
-      "source_url": "https://raw.githubusercontent.com/njedu2023-prog/a-share-top3-data/main/data/latest/intraday_features.csv",
-      "source_trade_date": "20261228",
+      "source_url": "https://raw.githubusercontent.com/njedu2023-prog/a-share-top3-data/main/data/raw/2026/20261229/intraday_features.csv",
+      "source_trade_date": "20261229",
       "status_code": 200,
       "error": "",
-      "dated_path": "data/market/raw/2026/20261228/intraday_features.csv",
+      "dated_path": "data/market/raw/2026/20261229/intraday_features.csv",
       "latest_path": "data/market/raw/latest/intraday_features.csv",
-      "bytes": 11593
+      "bytes": 16483
     },
     {
       "name": "limit_break_d",
@@ -359,10 +359,10 @@
       "required": false,
       "date_scoped": true,
       "success": false,
-      "source_url": "https://raw.githubusercontent.com/njedu2023-prog/a-share-top3-data/main/data/latest/limit_break_d.csv",
+      "source_url": "",
       "source_trade_date": null,
-      "status_code": 200,
-      "error": "trade_date_mismatch:requested=20261228,actual=missing"
+      "status_code": 404,
+      "error": "trade_date_mismatch:requested=20261229,actual=missing"
     },
     {
       "name": "limit_list_d",
@@ -370,13 +370,13 @@
       "required": false,
       "date_scoped": true,
       "success": true,
-      "source_url": "https://raw.githubusercontent.com/njedu2023-prog/a-share-top3-data/main/data/latest/limit_list_d.csv",
-      "source_trade_date": "20261228",
+      "source_url": "https://raw.githubusercontent.com/njedu2023-prog/a-share-top3-data/main/data/raw/2026/20261229/limit_list_d.csv",
+      "source_trade_date": "20261229",
       "status_code": 200,
       "error": "",
-      "dated_path": "data/market/raw/2026/20261228/limit_list_d.csv",
+      "dated_path": "data/market/raw/2026/20261229/limit_list_d.csv",
       "latest_path": "data/market/raw/latest/limit_list_d.csv",
-      "bytes": 7010
+      "bytes": 9455
     },
     {
       "name": "limit_up_tags",
@@ -384,13 +384,13 @@
       "required": false,
       "date_scoped": true,
       "success": true,
-      "source_url": "https://raw.githubusercontent.com/njedu2023-prog/a-share-top3-data/main/data/latest/limit_up_tags.csv",
-      "source_trade_date": "20261228",
+      "source_url": "https://raw.githubusercontent.com/njedu2023-prog/a-share-top3-data/main/data/raw/2026/20261229/limit_up_tags.csv",
+      "source_trade_date": "20261229",
       "status_code": 200,
       "error": "",
-      "dated_path": "data/market/raw/2026/20261228/limit_up_tags.csv",
+      "dated_path": "data/market/raw/2026/20261229/limit_up_tags.csv",
       "latest_path": "data/market/raw/latest/limit_up_tags.csv",
-      "bytes": 2473
+      "bytes": 3360
     },
     {
       "name": "moneyflow_hsgt",
@@ -398,11 +398,11 @@
       "required": false,
       "date_scoped": true,
       "success": true,
-      "source_url": "https://raw.githubusercontent.com/njedu2023-prog/a-share-top3-data/main/data/latest/moneyflow_hsgt.csv",
-      "source_trade_date": "20261228",
+      "source_url": "https://raw.githubusercontent.com/njedu2023-prog/a-share-top3-data/main/data/raw/2026/20261229/moneyflow_hsgt.csv",
+      "source_trade_date": "20261229",
       "status_code": 200,
       "error": "",
-      "dated_path": "data/market/raw/2026/20261228/moneyflow_hsgt.csv",
+      "dated_path": "data/market/raw/2026/20261229/moneyflow_hsgt.csv",
       "latest_path": "data/market/raw/latest/moneyflow_hsgt.csv",
       "bytes": 133
     },
@@ -412,13 +412,13 @@
       "required": false,
       "date_scoped": false,
       "success": true,
-      "source_url": "https://raw.githubusercontent.com/njedu2023-prog/a-share-top3-data/main/data/latest/namechange.csv",
+      "source_url": "https://raw.githubusercontent.com/njedu2023-prog/a-share-top3-data/main/data/raw/2026/20261229/namechange.csv",
       "source_trade_date": null,
       "status_code": 200,
       "error": "",
-      "dated_path": "data/market/raw/2026/20261228/namechange.csv",
+      "dated_path": "data/market/raw/2026/20261229/namechange.csv",
       "latest_path": "data/market/raw/latest/namechange.csv",
-      "bytes": 898
+      "bytes": 940
     },
     {
       "name": "stk_auction",
@@ -426,13 +426,13 @@
       "required": false,
       "date_scoped": true,
       "success": true,
-      "source_url": "https://raw.githubusercontent.com/njedu2023-prog/a-share-top3-data/main/data/latest/stk_auction.csv",
-      "source_trade_date": "20261228",
+      "source_url": "https://raw.githubusercontent.com/njedu2023-prog/a-share-top3-data/main/data/raw/2026/20261229/stk_auction.csv",
+      "source_trade_date": "20261229",
       "status_code": 200,
       "error": "",
-      "dated_path": "data/market/raw/2026/20261228/stk_auction.csv",
+      "dated_path": "data/market/raw/2026/20261229/stk_auction.csv",
       "latest_path": "data/market/raw/latest/stk_auction.csv",
-      "bytes": 221301
+      "bytes": 218028
     },
     {
       "name": "stk_limit",
@@ -440,13 +440,13 @@
       "required": true,
       "date_scoped": true,
       "success": true,
-      "source_url": "https://raw.githubusercontent.com/njedu2023-prog/a-share-top3-data/main/data/latest/stk_limit.csv",
-      "source_trade_date": "20261228",
+      "source_url": "https://raw.githubusercontent.com/njedu2023-prog/a-share-top3-data/main/data/raw/2026/20261229/stk_limit.csv",
+      "source_trade_date": "20261229",
       "status_code": 200,
       "error": "",
-      "dated_path": "data/market/raw/2026/20261228/stk_limit.csv",
+      "dated_path": "data/market/raw/2026/20261229/stk_limit.csv",
       "latest_path": "data/market/raw/latest/stk_limit.csv",
-      "bytes": 169510
+      "bytes": 169550
     },
     {
       "name": "stock_basic",
@@ -454,13 +454,13 @@
       "required": true,
       "date_scoped": false,
       "success": true,
-      "source_url": "https://raw.githubusercontent.com/njedu2023-prog/a-share-top3-data/main/data/latest/stock_basic.csv",
+      "source_url": "https://raw.githubusercontent.com/njedu2023-prog/a-share-top3-data/main/data/raw/2026/20261229/stock_basic.csv",
       "source_trade_date": null,
       "status_code": 200,
       "error": "",
-      "dated_path": "data/market/raw/2026/20261228/stock_basic.csv",
+      "dated_path": "data/market/raw/2026/20261229/stock_basic.csv",
       "latest_path": "data/market/raw/latest/stock_basic.csv",
-      "bytes": 364923
+      "bytes": 364921
     },
     {
       "name": "top_list",
@@ -468,13 +468,13 @@
       "required": false,
       "date_scoped": true,
       "success": true,
-      "source_url": "https://raw.githubusercontent.com/njedu2023-prog/a-share-top3-data/main/data/latest/top_list.csv",
-      "source_trade_date": "20261228",
+      "source_url": "https://raw.githubusercontent.com/njedu2023-prog/a-share-top3-data/main/data/raw/2026/20261229/top_list.csv",
+      "source_trade_date": "20261229",
       "status_code": 200,
       "error": "",
-      "dated_path": "data/market/raw/2026/20261228/top_list.csv",
+      "dated_path": "data/market/raw/2026/20261229/top_list.csv",
       "latest_path": "data/market/raw/latest/top_list.csv",
-      "bytes": 15447
+      "bytes": 19031
     }
   ],
   "required_failures": [],
