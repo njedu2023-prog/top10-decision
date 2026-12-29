@@ -1,7 +1,7 @@
 {
-  "created_at_utc": "2026-12-29T11:23:39+00:00",
+  "created_at_utc": "2026-12-29T12:05:04+00:00",
   "source": "url",
-  "source_ref": "https://raw.githubusercontent.com/njedu2023-prog/a-top10/main/outputs/decisio/pred_decisio_20261229.csv",
+  "source_ref": "https://raw.githubusercontent.com/njedu2023-prog/a-top10/main/outputs/decisio/pred_decisio_latest.csv",
   "sha256": "58e714c0951ab000440f5f54988f0e326c54789bd93a9540fa7a4fbc4b844bc9",
   "resolved_trade_date": "20261229",
   "csv_profile": {
