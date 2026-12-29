@@ -1,0 +1,21 @@
+{
+  "schema_version": "decision_auction_truth_v1",
+  "source": "tushare:stk_auction_o",
+  "trade_date": "20261229",
+  "rows": 58,
+  "requested_code_count": 58,
+  "fields": [
+    "ts_code",
+    "trade_date",
+    "close",
+    "open",
+    "high",
+    "low",
+    "vol",
+    "amount",
+    "vwap"
+  ],
+  "sha256": "48581e30ea22b7aa50f741f4d7e5c3c8aeef66fcb01660192db6ca7d595ff7e9",
+  "immutable": true,
+  "credential_persisted": false
+}
